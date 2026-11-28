@@ -54,7 +54,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 0,
+    "batch": 2208,
     "best_epoch": 4,
     "best_validation": {
       "AUPRC_AP": 0.8241831385897301,
@@ -68,7 +68,7 @@
     },
     "complete": false,
     "epoch": 5,
-    "optimizer_steps": 2176,
+    "optimizer_steps": 2314,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed42": {
@@ -180,21 +180,39 @@
     "status": "complete"
   },
   "focused_target_reference_full_seed42": {
-    "batch": 0,
-    "best_epoch": 9,
+    "batch": 188,
+    "best_epoch": 16,
     "best_validation": {
-      "AUPRC_AP": 0.8912599089295015,
-      "AUROC": 0.898886111111111,
-      "Accuracy": 0.8233333333333334,
-      "BalancedAccuracy": 0.8233333333333333,
-      "F1": 0.8309409888357256,
-      "MCC": 0.6493016852537905,
-      "P": 0.7966360856269113,
+      "AUPRC_AP": 0.8951539353210688,
+      "AUROC": 0.9015569444444445,
+      "Accuracy": 0.825,
+      "BalancedAccuracy": 0.825,
+      "F1": 0.8322683706070287,
+      "MCC": 0.6524549493480403,
+      "P": 0.799079754601227,
       "R": 0.8683333333333333
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 658,
+    "epoch": 18,
+    "optimizer_steps": 846,
+    "status": "validation_pending"
+  },
+  "focused_target_reference_mean_max_seed42": {
+    "batch": 0,
+    "best_epoch": 3,
+    "best_validation": {
+      "AUPRC_AP": 0.8566862780030426,
+      "AUROC": 0.8642694444444443,
+      "Accuracy": 0.79,
+      "BalancedAccuracy": 0.79,
+      "F1": 0.8012618296529969,
+      "MCC": 0.5837611604343663,
+      "P": 0.7604790419161677,
+      "R": 0.8466666666666667
+    },
+    "complete": false,
+    "epoch": 4,
+    "optimizer_steps": 141,
     "status": "training"
   },
   "focused_three_hop_c4_adapted_seed42": {
@@ -211,8 +229,8 @@
       "R": 0.8383333333333334
     },
     "complete": false,
-    "epoch": 10,
-    "optimizer_steps": 423,
+    "epoch": 11,
+    "optimizer_steps": 470,
     "status": "training"
   },
   "focused_three_hop_full_seed42": {
