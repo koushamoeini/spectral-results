@@ -126,7 +126,7 @@
     "status": "complete"
   },
   "focused_source_only_c4_adapted_seed123": {
-    "batch": 750,
+    "batch": 0,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.965963020455661,
@@ -139,9 +139,27 @@
       "R": 0.91
     },
     "complete": false,
-    "epoch": 10,
+    "epoch": 11,
     "optimizer_steps": 470,
-    "status": "validation_pending"
+    "status": "training"
+  },
+  "focused_source_only_c4_adapted_seed231": {
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.9138002358485041,
+      "AUROC": 0.9143583333333333,
+      "Accuracy": 0.8425,
+      "BalancedAccuracy": 0.8425,
+      "F1": 0.8377682403433476,
+      "MCC": 0.6861684341772942,
+      "P": 0.863716814159292,
+      "R": 0.8133333333333334
+    },
+    "complete": false,
+    "epoch": 2,
+    "optimizer_steps": 47,
+    "status": "training"
   },
   "focused_source_only_c4_adapted_seed42": {
     "batch": 0,
@@ -235,20 +253,20 @@
   },
   "focused_source_only_mean_max_seed231": {
     "batch": 188,
-    "best_epoch": 2,
+    "best_epoch": 5,
     "best_validation": {
-      "AUPRC_AP": 0.7966064588975366,
-      "AUROC": 0.8043055555555556,
-      "Accuracy": 0.7366666666666667,
-      "BalancedAccuracy": 0.7366666666666667,
-      "F1": 0.7401315789473685,
-      "MCC": 0.4735017194408773,
-      "P": 0.7305194805194806,
-      "R": 0.75
+      "AUPRC_AP": 0.8480971161564481,
+      "AUROC": 0.8570013888888889,
+      "Accuracy": 0.7833333333333333,
+      "BalancedAccuracy": 0.7833333333333333,
+      "F1": 0.7818791946308725,
+      "MCC": 0.5667170437540816,
+      "P": 0.7871621621621622,
+      "R": 0.7766666666666666
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 141,
+    "epoch": 6,
+    "optimizer_steps": 282,
     "status": "validation_pending"
   },
   "focused_source_only_mean_max_seed42": {
@@ -283,8 +301,8 @@
       "R": 0.9383333333333334
     },
     "complete": false,
-    "epoch": 21,
-    "optimizer_steps": 940,
+    "epoch": 22,
+    "optimizer_steps": 987,
     "status": "training"
   },
   "focused_target_reference_full_seed42": {
