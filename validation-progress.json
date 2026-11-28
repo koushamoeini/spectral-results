@@ -218,8 +218,8 @@
       "R": 0.8683333333333333
     },
     "complete": false,
-    "epoch": 18,
-    "optimizer_steps": 799,
+    "epoch": 19,
+    "optimizer_steps": 846,
     "status": "training"
   },
   "focused_two_hop_full_seed42": {
