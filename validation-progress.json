@@ -25,10 +25,28 @@
     "status": "training"
   },
   "bigclonebench_codebert_seed42": {
-    "batch": 7520,
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.7860713203783036,
+      "AUROC": 0.9527728650613421,
+      "Accuracy": 0.9499228503296395,
+      "BalancedAccuracy": 0.9468239724283237,
+      "F1": 0.8299190090519295,
+      "MCC": 0.8090027371914527,
+      "P": 0.7412765957446809,
+      "R": 0.9426406926406926
+    },
+    "complete": false,
+    "epoch": 2,
+    "optimizer_steps": 547,
+    "status": "training"
+  },
+  "codenet_codebert_seed42": {
+    "batch": 8368,
     "complete": false,
     "epoch": 1,
-    "optimizer_steps": 470,
+    "optimizer_steps": 523,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed42": {
