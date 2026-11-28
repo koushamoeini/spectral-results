@@ -1,6 +1,6 @@
 {
   "atcoder_codebert_seed42": {
-    "batch": 8352,
+    "batch": 8750,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.8867451260856803,
@@ -14,8 +14,8 @@
     },
     "complete": false,
     "epoch": 7,
-    "optimizer_steps": 3804,
-    "status": "training"
+    "optimizer_steps": 3829,
+    "status": "validation_pending"
   },
   "bigclonebench_cdlh_seed42": {
     "batch": 17500,
@@ -145,20 +145,20 @@
   },
   "focused_source_only_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 2,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.9575264433362514,
-      "AUROC": 0.9531249999999999,
-      "Accuracy": 0.89,
-      "BalancedAccuracy": 0.8899999999999999,
-      "F1": 0.8875638841567292,
-      "MCC": 0.7807333663193362,
-      "P": 0.9076655052264808,
-      "R": 0.8683333333333333
+      "AUPRC_AP": 0.9675097659560481,
+      "AUROC": 0.9651194444444444,
+      "Accuracy": 0.9025,
+      "BalancedAccuracy": 0.9025000000000001,
+      "F1": 0.8999144568006844,
+      "MCC": 0.8060766073266046,
+      "P": 0.9244288224956063,
+      "R": 0.8766666666666667
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 94,
+    "epoch": 4,
+    "optimizer_steps": 141,
     "status": "training"
   },
   "focused_source_only_c4_adapted_seed42": {
@@ -253,20 +253,20 @@
   },
   "focused_source_only_mean_max_seed231": {
     "batch": 0,
-    "best_epoch": 13,
+    "best_epoch": 18,
     "best_validation": {
-      "AUPRC_AP": 0.8719073341468847,
-      "AUROC": 0.8737250000000001,
-      "Accuracy": 0.7933333333333333,
-      "BalancedAccuracy": 0.7933333333333333,
-      "F1": 0.8080495356037152,
-      "MCC": 0.5936873019053681,
-      "P": 0.7543352601156069,
-      "R": 0.87
+      "AUPRC_AP": 0.8648698155406878,
+      "AUROC": 0.8654541666666667,
+      "Accuracy": 0.7941666666666667,
+      "BalancedAccuracy": 0.7941666666666667,
+      "F1": 0.7950207468879668,
+      "MCC": 0.5883537626381066,
+      "P": 0.7917355371900826,
+      "R": 0.7983333333333333
     },
     "complete": false,
-    "epoch": 16,
-    "optimizer_steps": 705,
+    "epoch": 19,
+    "optimizer_steps": 846,
     "status": "training"
   },
   "focused_source_only_mean_max_seed42": {
@@ -301,8 +301,8 @@
       "R": 0.9283333333333333
     },
     "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 1034,
+    "epoch": 24,
+    "optimizer_steps": 1081,
     "status": "training"
   },
   "focused_target_reference_full_seed42": {
