@@ -139,8 +139,8 @@
       "R": 0.9066666666666666
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 658,
+    "epoch": 16,
+    "optimizer_steps": 705,
     "status": "training"
   },
   "focused_source_only_c4_adapted_seed231": {
