@@ -139,8 +139,8 @@
       "R": 0.91
     },
     "complete": false,
-    "epoch": 9,
-    "optimizer_steps": 376,
+    "epoch": 10,
+    "optimizer_steps": 423,
     "status": "training"
   },
   "focused_source_only_c4_adapted_seed42": {
@@ -193,8 +193,8 @@
       "R": 0.8266666666666667
     },
     "complete": false,
-    "epoch": 28,
-    "optimizer_steps": 1269,
+    "epoch": 30,
+    "optimizer_steps": 1363,
     "status": "training"
   },
   "focused_source_only_full_seed42": {
