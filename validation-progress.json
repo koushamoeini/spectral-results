@@ -235,20 +235,20 @@
   },
   "focused_target_reference_c4_adapted_seed42": {
     "batch": 0,
-    "best_epoch": 7,
+    "best_epoch": 14,
     "best_validation": {
-      "AUPRC_AP": 0.9761598462142078,
-      "AUROC": 0.9724083333333333,
+      "AUPRC_AP": 0.9800007873010026,
+      "AUROC": 0.973736111111111,
       "Accuracy": 0.9425,
       "BalancedAccuracy": 0.9425,
-      "F1": 0.9410760034158838,
-      "MCC": 0.886035543879464,
-      "P": 0.9649737302977233,
-      "R": 0.9183333333333333
+      "F1": 0.9417721518987342,
+      "MCC": 0.885276692206229,
+      "P": 0.9538461538461539,
+      "R": 0.93
     },
     "complete": false,
-    "epoch": 14,
-    "optimizer_steps": 611,
+    "epoch": 15,
+    "optimizer_steps": 658,
     "status": "training"
   },
   "focused_target_reference_full_seed42": {
