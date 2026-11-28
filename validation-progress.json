@@ -73,20 +73,20 @@
   },
   "focused_direct_c4_adapted_seed123": {
     "batch": 0,
-    "best_epoch": 2,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.9526863717768654,
-      "AUROC": 0.9474277777777778,
-      "Accuracy": 0.8866666666666667,
-      "BalancedAccuracy": 0.8866666666666667,
-      "F1": 0.8888888888888888,
-      "MCC": 0.7739527433912545,
-      "P": 0.8717948717948718,
-      "R": 0.9066666666666666
+      "AUPRC_AP": 0.9627383154036091,
+      "AUROC": 0.9603722222222222,
+      "Accuracy": 0.8991666666666667,
+      "BalancedAccuracy": 0.8991666666666667,
+      "F1": 0.8992506244796004,
+      "MCC": 0.7983344421319396,
+      "P": 0.8985024958402662,
+      "R": 0.9
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 94,
+    "epoch": 4,
+    "optimizer_steps": 141,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed42": {
@@ -145,20 +145,20 @@
   },
   "focused_direct_mean_max_seed123": {
     "batch": 0,
-    "best_epoch": 19,
+    "best_epoch": 22,
     "best_validation": {
-      "AUPRC_AP": 0.8393737190506583,
-      "AUROC": 0.8429694444444443,
-      "Accuracy": 0.7716666666666666,
-      "BalancedAccuracy": 0.7716666666666667,
-      "F1": 0.7797427652733119,
-      "MCC": 0.5448002153791357,
-      "P": 0.7531055900621118,
-      "R": 0.8083333333333333
+      "AUPRC_AP": 0.8313808827367417,
+      "AUROC": 0.8404569444444444,
+      "Accuracy": 0.7766666666666666,
+      "BalancedAccuracy": 0.7766666666666666,
+      "F1": 0.7896389324960753,
+      "MCC": 0.5575903684505691,
+      "P": 0.7462908011869436,
+      "R": 0.8383333333333334
     },
     "complete": false,
-    "epoch": 21,
-    "optimizer_steps": 940,
+    "epoch": 24,
+    "optimizer_steps": 1081,
     "status": "training"
   },
   "focused_direct_mean_max_seed42": {
@@ -193,8 +193,8 @@
       "R": 0.9216666666666666
     },
     "complete": false,
-    "epoch": 27,
-    "optimizer_steps": 1222,
+    "epoch": 28,
+    "optimizer_steps": 1269,
     "status": "training"
   },
   "focused_source_only_c4_adapted_seed231": {
