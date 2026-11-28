@@ -54,21 +54,21 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8656,
-    "best_epoch": 7,
+    "batch": 0,
+    "best_epoch": 8,
     "best_validation": {
-      "AUPRC_AP": 0.8482210223120685,
-      "AUROC": 0.8856639564568548,
-      "Accuracy": 0.8160580021482277,
-      "BalancedAccuracy": 0.8160580021482278,
-      "F1": 0.8251659009698826,
-      "MCC": 0.635575114734213,
-      "P": 0.7862354085603113,
-      "R": 0.8681525241675617
+      "AUPRC_AP": 0.8657858047148665,
+      "AUROC": 0.8945208800349809,
+      "Accuracy": 0.8213614393125671,
+      "BalancedAccuracy": 0.8213614393125671,
+      "F1": 0.8303474657315907,
+      "MCC": 0.646359873148413,
+      "P": 0.7905790943304601,
+      "R": 0.874328678839957
     },
     "complete": false,
-    "epoch": 8,
-    "optimizer_steps": 4349,
+    "epoch": 9,
+    "optimizer_steps": 4352,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed42": {
@@ -127,20 +127,20 @@
   },
   "focused_direct_mean_max_seed123": {
     "batch": 0,
-    "best_epoch": 6,
+    "best_epoch": 8,
     "best_validation": {
-      "AUPRC_AP": 0.8140639323094812,
-      "AUROC": 0.8166375,
-      "Accuracy": 0.7425,
-      "BalancedAccuracy": 0.7424999999999999,
-      "F1": 0.762854950115119,
-      "MCC": 0.4923082709240354,
-      "P": 0.7069701280227596,
-      "R": 0.8283333333333334
+      "AUPRC_AP": 0.8123795381311072,
+      "AUROC": 0.8154666666666668,
+      "Accuracy": 0.7466666666666667,
+      "BalancedAccuracy": 0.7466666666666666,
+      "F1": 0.7470881863560732,
+      "MCC": 0.49333607409691377,
+      "P": 0.7458471760797342,
+      "R": 0.7483333333333333
     },
     "complete": false,
-    "epoch": 7,
-    "optimizer_steps": 282,
+    "epoch": 10,
+    "optimizer_steps": 423,
     "status": "training"
   },
   "focused_direct_mean_max_seed42": {
@@ -175,8 +175,8 @@
       "R": 0.9216666666666666
     },
     "complete": false,
-    "epoch": 24,
-    "optimizer_steps": 1081,
+    "epoch": 25,
+    "optimizer_steps": 1128,
     "status": "training"
   },
   "focused_source_only_c4_adapted_seed231": {
