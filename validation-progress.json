@@ -180,7 +180,7 @@
     "status": "complete"
   },
   "focused_target_reference_c4_adapted_seed42": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 3,
     "best_validation": {
       "AUPRC_AP": 0.9725078387920068,
@@ -194,8 +194,8 @@
     },
     "complete": false,
     "epoch": 4,
-    "optimizer_steps": 141,
-    "status": "training"
+    "optimizer_steps": 188,
+    "status": "validation_pending"
   },
   "focused_target_reference_full_seed42": {
     "batch": 0,
@@ -247,8 +247,8 @@
       "R": 0.85
     },
     "complete": false,
-    "epoch": 17,
-    "optimizer_steps": 752,
+    "epoch": 18,
+    "optimizer_steps": 799,
     "status": "training"
   },
   "focused_three_hop_full_seed42": {
