@@ -126,7 +126,7 @@
     "status": "complete"
   },
   "focused_target_reference_c4_adapted_seed231": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 10,
     "best_validation": {
       "AUPRC_AP": 0.9787533207777078,
@@ -140,8 +140,8 @@
     },
     "complete": false,
     "epoch": 11,
-    "optimizer_steps": 470,
-    "status": "training"
+    "optimizer_steps": 517,
+    "status": "validation_pending"
   },
   "focused_target_reference_full_seed123": {
     "batch": 0,
@@ -235,20 +235,20 @@
   },
   "focused_three_hop_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 3,
+    "best_epoch": 4,
     "best_validation": {
-      "AUPRC_AP": 0.9276885641782027,
-      "AUROC": 0.9179625,
-      "Accuracy": 0.8491666666666666,
-      "BalancedAccuracy": 0.8491666666666666,
-      "F1": 0.8487886382623224,
-      "MCC": 0.6983420626636753,
-      "P": 0.8509212730318257,
-      "R": 0.8466666666666667
+      "AUPRC_AP": 0.9415077310103701,
+      "AUROC": 0.9335805555555556,
+      "Accuracy": 0.8725,
+      "BalancedAccuracy": 0.8725,
+      "F1": 0.8746928746928747,
+      "MCC": 0.7454567321655398,
+      "P": 0.8599033816425121,
+      "R": 0.89
     },
     "complete": false,
-    "epoch": 4,
-    "optimizer_steps": 141,
+    "epoch": 5,
+    "optimizer_steps": 188,
     "status": "training"
   },
   "focused_three_hop_mean_max_seed231": {
