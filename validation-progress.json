@@ -121,8 +121,8 @@
       "R": 0.9266666666666666
     },
     "complete": false,
-    "epoch": 29,
-    "optimizer_steps": 1316,
+    "epoch": 30,
+    "optimizer_steps": 1363,
     "status": "training"
   },
   "focused_target_reference_c4_adapted_seed231": {
@@ -139,8 +139,8 @@
       "R": 0.9216666666666666
     },
     "complete": false,
-    "epoch": 5,
-    "optimizer_steps": 188,
+    "epoch": 6,
+    "optimizer_steps": 235,
     "status": "training"
   },
   "focused_target_reference_full_seed123": {
