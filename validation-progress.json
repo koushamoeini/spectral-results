@@ -66,10 +66,10 @@
       "P": 0.9327586206896552,
       "R": 0.9016666666666666
     },
-    "complete": false,
-    "epoch": 30,
-    "optimizer_steps": 1363,
-    "status": "training"
+    "complete": true,
+    "epoch": 31,
+    "optimizer_steps": 1410,
+    "status": "complete"
   },
   "focused_direct_c4_adapted_seed231": {
     "batch": 0,
