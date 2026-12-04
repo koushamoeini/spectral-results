@@ -90,22 +90,22 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
-    "best_epoch": 10,
+    "batch": 0,
+    "best_epoch": 11,
     "best_validation": {
-      "AUPRC_AP": 0.862754401530967,
-      "AUROC": 0.8917873193994654,
-      "Accuracy": 0.818609022556391,
-      "BalancedAccuracy": 0.8186090225563909,
-      "F1": 0.82434013782343,
-      "MCC": 0.6385789910277992,
-      "P": 0.799092513234182,
-      "R": 0.8512352309344791
+      "AUPRC_AP": 0.8657596675780735,
+      "AUROC": 0.8965423066450844,
+      "Accuracy": 0.8247180451127819,
+      "BalancedAccuracy": 0.824718045112782,
+      "F1": 0.8319927932565472,
+      "MCC": 0.6518851407309246,
+      "P": 0.7988385024094897,
+      "R": 0.8680182599355531
     },
     "complete": false,
-    "epoch": 11,
+    "epoch": 12,
     "optimizer_steps": 5984,
-    "status": "validation_pending"
+    "status": "training"
   },
   "focused_target_reference_c4_adapted_seed123": {
     "batch": 0,
@@ -121,8 +121,8 @@
       "R": 0.9433333333333334
     },
     "complete": false,
-    "epoch": 20,
-    "optimizer_steps": 893,
+    "epoch": 21,
+    "optimizer_steps": 940,
     "status": "training"
   },
   "focused_target_reference_full_seed123": {
@@ -181,20 +181,20 @@
   },
   "focused_target_reference_mean_max_seed231": {
     "batch": 0,
-    "best_epoch": 4,
+    "best_epoch": 6,
     "best_validation": {
-      "AUPRC_AP": 0.8957472926727568,
-      "AUROC": 0.8934569444444446,
-      "Accuracy": 0.8133333333333334,
-      "BalancedAccuracy": 0.8133333333333334,
-      "F1": 0.8157894736842105,
-      "MCC": 0.6268896003865136,
-      "P": 0.8051948051948052,
-      "R": 0.8266666666666667
+      "AUPRC_AP": 0.8992207491216022,
+      "AUROC": 0.8983388888888889,
+      "Accuracy": 0.82,
+      "BalancedAccuracy": 0.8200000000000001,
+      "F1": 0.824390243902439,
+      "MCC": 0.6408015031318514,
+      "P": 0.8047619047619048,
+      "R": 0.845
     },
     "complete": false,
-    "epoch": 5,
-    "optimizer_steps": 188,
+    "epoch": 9,
+    "optimizer_steps": 376,
     "status": "training"
   },
   "focused_three_hop_c4_adapted_seed123": {
