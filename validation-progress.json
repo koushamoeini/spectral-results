@@ -18,11 +18,11 @@
     "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
-    "batch": 14112,
+    "batch": 17500,
     "complete": false,
     "epoch": 1,
-    "optimizer_steps": 441,
-    "status": "training"
+    "optimizer_steps": 547,
+    "status": "validation_pending"
   },
   "bigclonebench_codebert_seed42": {
     "batch": 0,
@@ -92,8 +92,8 @@
       "R": 0.8833333333333333
     },
     "complete": false,
-    "epoch": 8,
-    "optimizer_steps": 329,
+    "epoch": 9,
+    "optimizer_steps": 376,
     "status": "training"
   },
   "focused_two_hop_full_seed123": {
