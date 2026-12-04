@@ -91,20 +91,20 @@
   },
   "focused_two_hop_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 6,
+    "best_epoch": 9,
     "best_validation": {
-      "AUPRC_AP": 0.9439265894828284,
-      "AUROC": 0.9345625,
-      "Accuracy": 0.8858333333333334,
-      "BalancedAccuracy": 0.8858333333333333,
-      "F1": 0.885547201336675,
-      "MCC": 0.7716763126808631,
-      "P": 0.8877721943048577,
-      "R": 0.8833333333333333
+      "AUPRC_AP": 0.944014070481038,
+      "AUROC": 0.9339638888888888,
+      "Accuracy": 0.8883333333333333,
+      "BalancedAccuracy": 0.8883333333333333,
+      "F1": 0.8848797250859106,
+      "MCC": 0.7780684526262526,
+      "P": 0.9131205673758865,
+      "R": 0.8583333333333333
     },
     "complete": false,
-    "epoch": 9,
-    "optimizer_steps": 376,
+    "epoch": 10,
+    "optimizer_steps": 423,
     "status": "training"
   },
   "focused_two_hop_full_seed123": {
