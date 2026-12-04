@@ -121,8 +121,8 @@
       "R": 0.9233333333333333
     },
     "complete": false,
-    "epoch": 12,
-    "optimizer_steps": 517,
+    "epoch": 13,
+    "optimizer_steps": 564,
     "status": "training"
   },
   "focused_target_reference_full_seed123": {
@@ -145,20 +145,20 @@
   },
   "focused_target_reference_full_seed231": {
     "batch": 0,
-    "best_epoch": 5,
+    "best_epoch": 7,
     "best_validation": {
-      "AUPRC_AP": 0.8733356758333483,
-      "AUROC": 0.8720861111111111,
-      "Accuracy": 0.7941666666666667,
-      "BalancedAccuracy": 0.7941666666666667,
-      "F1": 0.8012872083668544,
-      "MCC": 0.5898500510486475,
-      "P": 0.7744945567651633,
-      "R": 0.83
+      "AUPRC_AP": 0.8905633764302003,
+      "AUROC": 0.8940611111111111,
+      "Accuracy": 0.8225,
+      "BalancedAccuracy": 0.8225,
+      "F1": 0.8300079808459697,
+      "MCC": 0.6475312184039445,
+      "P": 0.7963246554364471,
+      "R": 0.8666666666666667
     },
     "complete": false,
-    "epoch": 7,
-    "optimizer_steps": 282,
+    "epoch": 10,
+    "optimizer_steps": 423,
     "status": "training"
   },
   "focused_target_reference_mean_max_seed123": {
