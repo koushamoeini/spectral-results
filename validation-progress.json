@@ -54,25 +54,25 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
-    "best_epoch": 6,
+    "batch": 0,
+    "best_epoch": 7,
     "best_validation": {
-      "AUPRC_AP": 0.8448128868568636,
-      "AUROC": 0.8760118129449757,
-      "Accuracy": 0.8010204081632653,
-      "BalancedAccuracy": 0.8010204081632653,
-      "F1": 0.814308983836612,
-      "MCC": 0.6083035921646824,
-      "P": 0.7633309842612168,
-      "R": 0.8725832438238453
+      "AUPRC_AP": 0.8449468575569437,
+      "AUROC": 0.8810693634115979,
+      "Accuracy": 0.8094790547798066,
+      "BalancedAccuracy": 0.8094790547798068,
+      "F1": 0.8202204484986697,
+      "MCC": 0.6234250859442544,
+      "P": 0.7764451906932118,
+      "R": 0.8692266380236305
     },
     "complete": false,
-    "epoch": 7,
+    "epoch": 8,
     "optimizer_steps": 3808,
-    "status": "validation_pending"
+    "status": "training"
   },
   "focused_three_hop_c4_adapted_seed123": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 8,
     "best_validation": {
       "AUPRC_AP": 0.9327105267189876,
@@ -86,8 +86,8 @@
     },
     "complete": false,
     "epoch": 10,
-    "optimizer_steps": 423,
-    "status": "training"
+    "optimizer_steps": 470,
+    "status": "validation_pending"
   },
   "focused_three_hop_full_seed123": {
     "batch": 0,
