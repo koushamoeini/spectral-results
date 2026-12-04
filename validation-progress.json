@@ -90,7 +90,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 5952,
+    "batch": 8693,
     "best_epoch": 7,
     "best_validation": {
       "AUPRC_AP": 0.8449468575569437,
@@ -104,8 +104,8 @@
     },
     "complete": false,
     "epoch": 8,
-    "optimizer_steps": 4180,
-    "status": "incomplete_session_budget"
+    "optimizer_steps": 4352,
+    "status": "validation_pending"
   },
   "focused_three_hop_c4_adapted_seed123": {
     "batch": 0,
@@ -121,8 +121,8 @@
       "R": 0.8583333333333333
     },
     "complete": false,
-    "epoch": 19,
-    "optimizer_steps": 846,
+    "epoch": 20,
+    "optimizer_steps": 893,
     "status": "training"
   },
   "focused_three_hop_mean_max_seed231": {
