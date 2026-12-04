@@ -1,0 +1,16 @@
+{
+  "focused_direct_c4_adapted_seed231": {
+    "batch": 750,
+    "complete": false,
+    "epoch": 1,
+    "optimizer_steps": 47,
+    "status": "validation_pending"
+  },
+  "focused_source_only_c4_adapted_seed231": {
+    "batch": 750,
+    "complete": false,
+    "epoch": 1,
+    "optimizer_steps": 47,
+    "status": "validation_pending"
+  }
+}
