@@ -1,0 +1,38 @@
+{
+  "focused_two_hop_full_seed123": {
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.5464950115024739,
+      "AUROC": 0.5170625,
+      "Accuracy": 0.5283333333333333,
+      "BalancedAccuracy": 0.5283333333333333,
+      "F1": 0.18208092485549132,
+      "MCC": 0.10649154383855765,
+      "P": 0.6847826086956522,
+      "R": 0.105
+    },
+    "complete": false,
+    "epoch": 2,
+    "optimizer_steps": 47,
+    "status": "training"
+  },
+  "focused_two_hop_mean_max_seed123": {
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.6539999772325048,
+      "AUROC": 0.6493319444444445,
+      "Accuracy": 0.6133333333333333,
+      "BalancedAccuracy": 0.6133333333333333,
+      "F1": 0.5580952380952381,
+      "MCC": 0.23410032670409278,
+      "P": 0.6511111111111111,
+      "R": 0.48833333333333334
+    },
+    "complete": false,
+    "epoch": 2,
+    "optimizer_steps": 47,
+    "status": "training"
+  }
+}
