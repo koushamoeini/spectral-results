@@ -138,10 +138,10 @@
       "P": 0.9131205673758865,
       "R": 0.8583333333333333
     },
-    "complete": false,
-    "epoch": 30,
-    "optimizer_steps": 1363,
-    "status": "training"
+    "complete": true,
+    "epoch": 31,
+    "optimizer_steps": 1410,
+    "status": "complete"
   },
   "focused_two_hop_full_seed123": {
     "batch": 0,
