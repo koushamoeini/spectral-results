@@ -1,6 +1,6 @@
 {
   "atcoder_c4_adapted_seed42": {
-    "batch": 0,
+    "batch": 7520,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.9778072528847275,
@@ -14,11 +14,11 @@
     },
     "complete": false,
     "epoch": 7,
-    "optimizer_steps": 3282,
-    "status": "training"
+    "optimizer_steps": 3752,
+    "status": "incomplete_session_budget"
   },
   "atcoder_cdlh_seed42": {
-    "batch": 7648,
+    "batch": 13664,
     "best_epoch": 1,
     "best_validation": {
       "AUPRC_AP": 0.7377726719940572,
@@ -32,7 +32,7 @@
     },
     "complete": false,
     "epoch": 2,
-    "optimizer_steps": 786,
-    "status": "training"
+    "optimizer_steps": 974,
+    "status": "incomplete_session_budget"
   }
 }
