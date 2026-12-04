@@ -121,26 +121,26 @@
       "R": 0.9266666666666666
     },
     "complete": false,
-    "epoch": 28,
-    "optimizer_steps": 1269,
+    "epoch": 29,
+    "optimizer_steps": 1316,
     "status": "training"
   },
   "focused_target_reference_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 3,
+    "best_epoch": 4,
     "best_validation": {
-      "AUPRC_AP": 0.9751750597486634,
-      "AUROC": 0.9721638888888888,
-      "Accuracy": 0.9241666666666667,
-      "BalancedAccuracy": 0.9241666666666667,
-      "F1": 0.9248554913294798,
-      "MCC": 0.8484759364118293,
-      "P": 0.9165302782324058,
-      "R": 0.9333333333333333
+      "AUPRC_AP": 0.9786562847681867,
+      "AUROC": 0.9745555555555555,
+      "Accuracy": 0.9391666666666667,
+      "BalancedAccuracy": 0.9391666666666667,
+      "F1": 0.9380831212892281,
+      "MCC": 0.8788718072734664,
+      "P": 0.9550949913644214,
+      "R": 0.9216666666666666
     },
     "complete": false,
-    "epoch": 4,
-    "optimizer_steps": 141,
+    "epoch": 5,
+    "optimizer_steps": 188,
     "status": "training"
   },
   "focused_target_reference_full_seed123": {
