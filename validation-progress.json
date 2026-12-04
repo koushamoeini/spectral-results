@@ -13,8 +13,8 @@
       "R": 0.9606666666666667
     },
     "complete": false,
-    "epoch": 20,
-    "optimizer_steps": 10393,
+    "epoch": 21,
+    "optimizer_steps": 10940,
     "status": "training"
   },
   "atcoder_without_spectral_seed231_f1_v1": {
