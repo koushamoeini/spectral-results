@@ -108,7 +108,7 @@
     "status": "training"
   },
   "focused_target_reference_full_seed123": {
-    "batch": 188,
+    "batch": 0,
     "best_epoch": 10,
     "best_validation": {
       "AUPRC_AP": 0.9071960185794247,
@@ -121,12 +121,12 @@
       "R": 0.8516666666666667
     },
     "complete": false,
-    "epoch": 12,
-    "optimizer_steps": 564,
-    "status": "validation_pending"
+    "epoch": 16,
+    "optimizer_steps": 705,
+    "status": "training"
   },
   "focused_three_hop_c4_adapted_seed123": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 24,
     "best_validation": {
       "AUPRC_AP": 0.9330989799350766,
@@ -140,8 +140,8 @@
     },
     "complete": false,
     "epoch": 26,
-    "optimizer_steps": 1175,
-    "status": "training"
+    "optimizer_steps": 1222,
+    "status": "validation_pending"
   },
   "focused_three_hop_mean_max_seed231": {
     "batch": 0,
