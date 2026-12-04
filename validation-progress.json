@@ -19,24 +19,24 @@
   },
   "atcoder_without_spectral_seed231_f1_v1": {
     "batch": 0,
-    "best_epoch": 13,
+    "best_epoch": 14,
     "best_validation": {
-      "AUPRC_AP": 0.8242987691301681,
-      "AUROC": 0.8488386933333334,
-      "Accuracy": 0.77,
-      "BalancedAccuracy": 0.77,
-      "F1": 0.7928674351585014,
-      "MCC": 0.5536649454115914,
-      "P": 0.7211664482306684,
-      "R": 0.8804
+      "AUPRC_AP": 0.8367461773602878,
+      "AUROC": 0.8626050222222222,
+      "Accuracy": 0.7872,
+      "BalancedAccuracy": 0.7872,
+      "F1": 0.8019359642591214,
+      "MCC": 0.5808666069224447,
+      "P": 0.75,
+      "R": 0.8616
     },
     "complete": false,
-    "epoch": 14,
-    "optimizer_steps": 7111,
+    "epoch": 15,
+    "optimizer_steps": 7658,
     "status": "training"
   },
   "atcoder_without_spectral_seed42_f1_v1": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.5141048565716156,
@@ -50,8 +50,8 @@
     },
     "complete": false,
     "epoch": 12,
-    "optimizer_steps": 6017,
-    "status": "training"
+    "optimizer_steps": 6564,
+    "status": "validation_pending"
   },
   "focused_direct_c4_adapted_seed123": {
     "batch": 0,
@@ -67,26 +67,26 @@
       "R": 0.9016666666666666
     },
     "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 1034,
+    "epoch": 24,
+    "optimizer_steps": 1081,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 11,
+    "best_epoch": 26,
     "best_validation": {
-      "AUPRC_AP": 0.9755508301918125,
-      "AUROC": 0.9688083333333333,
+      "AUPRC_AP": 0.9707221552564438,
+      "AUROC": 0.9617805555555555,
       "Accuracy": 0.9241666666666667,
-      "BalancedAccuracy": 0.9241666666666666,
-      "F1": 0.9217540842648323,
-      "MCC": 0.8499509599782307,
-      "P": 0.9520426287744227,
-      "R": 0.8933333333333333
+      "BalancedAccuracy": 0.9241666666666667,
+      "F1": 0.9218884120171674,
+      "MCC": 0.8497803722536321,
+      "P": 0.9504424778761061,
+      "R": 0.895
     },
     "complete": false,
-    "epoch": 26,
-    "optimizer_steps": 1175,
+    "epoch": 27,
+    "optimizer_steps": 1222,
     "status": "training"
   },
   "focused_direct_full_seed231": {
