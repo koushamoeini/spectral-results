@@ -36,7 +36,7 @@
     "status": "training"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
-    "batch": 1836,
+    "batch": 0,
     "best_epoch": 28,
     "best_validation": {
       "AUPRC_AP": 0.8521774142748529,
@@ -49,12 +49,12 @@
       "R": 0.8704
     },
     "complete": false,
-    "epoch": 37,
-    "optimizer_steps": 20151,
+    "epoch": 38,
+    "optimizer_steps": 20239,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
-    "batch": 616,
+    "batch": 0,
     "best_epoch": 32,
     "best_validation": {
       "AUPRC_AP": 0.8733187661453722,
@@ -67,8 +67,8 @@
       "R": 0.9248
     },
     "complete": false,
-    "epoch": 34,
-    "optimizer_steps": 18205,
+    "epoch": 35,
+    "optimizer_steps": 18598,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
