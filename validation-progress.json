@@ -25,40 +25,40 @@
     "status": "training"
   },
   "bigclonebench_codebert_seed42": {
-    "batch": 8750,
-    "best_epoch": 2,
+    "batch": 0,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.933398594251196,
-      "AUROC": 0.9861834646685572,
-      "Accuracy": 0.9768550988918502,
-      "BalancedAccuracy": 0.9632164571930889,
-      "F1": 0.9136577708006279,
-      "MCC": 0.9009638637305466,
-      "P": 0.8844984802431611,
-      "R": 0.9448051948051948
+      "AUPRC_AP": 0.9416057242272929,
+      "AUROC": 0.9842334069368719,
+      "Accuracy": 0.9831673446486183,
+      "BalancedAccuracy": 0.9636187476235825,
+      "F1": 0.9352051835853131,
+      "MCC": 0.9255353478236414,
+      "P": 0.9331896551724138,
+      "R": 0.9372294372294372
     },
     "complete": false,
-    "epoch": 3,
+    "epoch": 4,
     "optimizer_steps": 1641,
-    "status": "validation_pending"
+    "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
-    "best_epoch": 2,
+    "batch": 0,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.7158582814240281,
-      "AUROC": 0.7861242891639103,
-      "Accuracy": 0.734156820622986,
-      "BalancedAccuracy": 0.734156820622986,
-      "F1": 0.7568762278978389,
-      "MCC": 0.4767134557270531,
-      "P": 0.6972850678733031,
-      "R": 0.8276047261009667
+      "AUPRC_AP": 0.752613679532768,
+      "AUROC": 0.81028500972298,
+      "Accuracy": 0.7472475832438239,
+      "BalancedAccuracy": 0.7472475832438239,
+      "F1": 0.7640533934950179,
+      "MCC": 0.4995903015942508,
+      "P": 0.7164179104477612,
+      "R": 0.8184747583243824
     },
     "complete": false,
-    "epoch": 3,
+    "epoch": 4,
     "optimizer_steps": 1632,
-    "status": "validation_pending"
+    "status": "training"
   },
   "focused_two_hop_c4_adapted_seed123": {
     "batch": 0,
@@ -74,8 +74,8 @@
       "R": 0.8733333333333333
     },
     "complete": false,
-    "epoch": 21,
-    "optimizer_steps": 940,
+    "epoch": 22,
+    "optimizer_steps": 987,
     "status": "training"
   },
   "focused_two_hop_c4_adapted_seed231": {
