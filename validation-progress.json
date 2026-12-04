@@ -55,20 +55,20 @@
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
     "batch": 0,
-    "best_epoch": 23,
+    "best_epoch": 24,
     "best_validation": {
-      "AUPRC_AP": 0.8628900739150939,
-      "AUROC": 0.8848741955555555,
-      "Accuracy": 0.8082666666666667,
-      "BalancedAccuracy": 0.8082666666666667,
-      "F1": 0.8216323492929795,
-      "MCC": 0.6235758642419297,
-      "P": 0.7680890538033395,
-      "R": 0.8832
+      "AUPRC_AP": 0.8663512983768851,
+      "AUROC": 0.8918297866666667,
+      "Accuracy": 0.8092,
+      "BalancedAccuracy": 0.8092,
+      "F1": 0.8292973875700823,
+      "MCC": 0.6362909584632521,
+      "P": 0.7502698035829916,
+      "R": 0.9269333333333334
     },
     "complete": false,
-    "epoch": 24,
-    "optimizer_steps": 12581,
+    "epoch": 25,
+    "optimizer_steps": 13128,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
@@ -126,7 +126,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
+    "batch": 0,
     "best_epoch": 14,
     "best_validation": {
       "AUPRC_AP": 0.8625412218662598,
@@ -139,8 +139,8 @@
       "R": 0.8686895810955961
     },
     "complete": false,
-    "epoch": 19,
+    "epoch": 20,
     "optimizer_steps": 10336,
-    "status": "validation_pending"
+    "status": "training"
   }
 }
