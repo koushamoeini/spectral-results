@@ -62,20 +62,20 @@
   },
   "focused_two_hop_c4_adapted_seed123": {
     "batch": 0,
-    "best_epoch": 6,
+    "best_epoch": 8,
     "best_validation": {
-      "AUPRC_AP": 0.9532267636218572,
-      "AUROC": 0.9439722222222222,
-      "Accuracy": 0.8958333333333334,
-      "BalancedAccuracy": 0.8958333333333333,
-      "F1": 0.891961970613656,
-      "MCC": 0.7937075757736758,
-      "P": 0.926391382405745,
-      "R": 0.86
+      "AUPRC_AP": 0.9499127181312188,
+      "AUROC": 0.9427638888888888,
+      "Accuracy": 0.8966666666666666,
+      "BalancedAccuracy": 0.8966666666666667,
+      "F1": 0.8938356164383562,
+      "MCC": 0.7944640423815229,
+      "P": 0.9190140845070423,
+      "R": 0.87
     },
     "complete": false,
-    "epoch": 8,
-    "optimizer_steps": 329,
+    "epoch": 9,
+    "optimizer_steps": 376,
     "status": "training"
   },
   "focused_two_hop_full_seed123": {
@@ -110,8 +110,8 @@
       "R": 0.7483333333333333
     },
     "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 1034,
+    "epoch": 26,
+    "optimizer_steps": 1175,
     "status": "training"
   },
   "focused_two_hop_mean_max_seed123": {
