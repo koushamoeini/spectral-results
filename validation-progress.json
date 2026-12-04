@@ -1,6 +1,6 @@
 {
   "atcoder_without_spectral_seed123_f1_v1": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.5191330675248793,
@@ -13,26 +13,26 @@
       "R": 0.9997333333333334
     },
     "complete": false,
-    "epoch": 11,
+    "epoch": 12,
     "optimizer_steps": 6017,
-    "status": "validation_pending"
+    "status": "training"
   },
   "atcoder_without_spectral_seed231_f1_v1": {
     "batch": 0,
-    "best_epoch": 10,
+    "best_epoch": 11,
     "best_validation": {
-      "AUPRC_AP": 0.8011676184155214,
-      "AUROC": 0.836797911111111,
-      "Accuracy": 0.7551333333333333,
-      "BalancedAccuracy": 0.7551333333333334,
-      "F1": 0.7820307400154294,
-      "MCC": 0.5265548851960593,
-      "P": 0.7046305207999144,
-      "R": 0.8785333333333334
+      "AUPRC_AP": 0.8107835186689218,
+      "AUROC": 0.8461890399999998,
+      "Accuracy": 0.766,
+      "BalancedAccuracy": 0.766,
+      "F1": 0.7922339292056352,
+      "MCC": 0.5498206805546259,
+      "P": 0.7123695976154992,
+      "R": 0.8922666666666667
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 5470,
+    "epoch": 12,
+    "optimizer_steps": 6017,
     "status": "training"
   },
   "atcoder_without_spectral_seed42_f1_v1": {
