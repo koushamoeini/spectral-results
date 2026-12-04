@@ -36,7 +36,7 @@
     "status": "incomplete_session_budget"
   },
   "atcoder_codebert_seed42": {
-    "batch": 8192,
+    "batch": 8528,
     "best_epoch": 13,
     "best_validation": {
       "AUPRC_AP": 0.9339245486646411,
@@ -50,8 +50,8 @@
     },
     "complete": false,
     "epoch": 15,
-    "optimizer_steps": 8170,
-    "status": "training"
+    "optimizer_steps": 8191,
+    "status": "incomplete_session_budget"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
     "batch": 1328,
