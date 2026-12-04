@@ -1,6 +1,6 @@
 {
   "atcoder_codebert_seed42": {
-    "batch": 0,
+    "batch": 8750,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.9213754898316132,
@@ -14,8 +14,8 @@
     },
     "complete": false,
     "epoch": 7,
-    "optimizer_steps": 3282,
-    "status": "training"
+    "optimizer_steps": 3829,
+    "status": "validation_pending"
   },
   "bigclonebench_cdlh_seed42": {
     "batch": 0,
@@ -36,7 +36,7 @@
     "status": "training"
   },
   "bigclonebench_codebert_seed42": {
-    "batch": 8750,
+    "batch": 0,
     "best_epoch": 4,
     "best_validation": {
       "AUPRC_AP": 0.9239728460479647,
@@ -49,9 +49,9 @@
       "R": 0.9588744588744589
     },
     "complete": false,
-    "epoch": 7,
+    "epoch": 8,
     "optimizer_steps": 3829,
-    "status": "validation_pending"
+    "status": "training"
   },
   "codenet_codebert_seed42": {
     "batch": 0,
@@ -73,20 +73,20 @@
   },
   "focused_three_hop_c4_adapted_seed123": {
     "batch": 0,
-    "best_epoch": 8,
+    "best_epoch": 13,
     "best_validation": {
-      "AUPRC_AP": 0.9327105267189876,
-      "AUROC": 0.9195111111111111,
+      "AUPRC_AP": 0.9368940887317191,
+      "AUROC": 0.9224833333333331,
       "Accuracy": 0.8708333333333333,
       "BalancedAccuracy": 0.8708333333333333,
-      "F1": 0.8653344917463076,
-      "MCC": 0.7441523595580638,
-      "P": 0.9038112522686026,
-      "R": 0.83
+      "F1": 0.869198312236287,
+      "MCC": 0.7418985461991938,
+      "P": 0.8803418803418803,
+      "R": 0.8583333333333333
     },
     "complete": false,
-    "epoch": 13,
-    "optimizer_steps": 564,
+    "epoch": 14,
+    "optimizer_steps": 611,
     "status": "training"
   },
   "focused_three_hop_full_seed123": {
@@ -145,20 +145,20 @@
   },
   "focused_three_hop_mean_max_seed231": {
     "batch": 0,
-    "best_epoch": 6,
+    "best_epoch": 9,
     "best_validation": {
-      "AUPRC_AP": 0.6993816440203472,
-      "AUROC": 0.7131972222222223,
-      "Accuracy": 0.6583333333333333,
-      "BalancedAccuracy": 0.6583333333333333,
-      "F1": 0.662828947368421,
-      "MCC": 0.3167793193442489,
-      "P": 0.6542207792207793,
-      "R": 0.6716666666666666
+      "AUPRC_AP": 0.699471343681979,
+      "AUROC": 0.716151388888889,
+      "Accuracy": 0.6683333333333333,
+      "BalancedAccuracy": 0.6683333333333333,
+      "F1": 0.6721581548599671,
+      "MCC": 0.33675835225479567,
+      "P": 0.6644951140065146,
+      "R": 0.68
     },
     "complete": false,
-    "epoch": 7,
-    "optimizer_steps": 282,
+    "epoch": 10,
+    "optimizer_steps": 423,
     "status": "training"
   },
   "focused_two_hop_c4_adapted_seed123": {
