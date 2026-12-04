@@ -54,7 +54,7 @@
     "status": "training"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
-    "batch": 0,
+    "batch": 864,
     "best_epoch": 10,
     "best_validation": {
       "AUPRC_AP": 0.8341629345742331,
@@ -68,7 +68,7 @@
     },
     "complete": false,
     "epoch": 12,
-    "optimizer_steps": 6017,
+    "optimizer_steps": 6233,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
