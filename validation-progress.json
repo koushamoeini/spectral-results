@@ -146,8 +146,8 @@
       "R": 0.7183333333333334
     },
     "complete": false,
-    "epoch": 18,
-    "optimizer_steps": 799,
+    "epoch": 21,
+    "optimizer_steps": 940,
     "status": "training"
   }
 }
