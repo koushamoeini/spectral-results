@@ -90,7 +90,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8224,
+    "batch": 8693,
     "best_epoch": 9,
     "best_validation": {
       "AUPRC_AP": 0.8678589829109162,
@@ -104,8 +104,8 @@
     },
     "complete": false,
     "epoch": 10,
-    "optimizer_steps": 5410,
-    "status": "training"
+    "optimizer_steps": 5440,
+    "status": "validation_pending"
   },
   "focused_target_reference_c4_adapted_seed123": {
     "batch": 0,
