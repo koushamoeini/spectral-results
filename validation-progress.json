@@ -1,0 +1,146 @@
+{
+  "atcoder_c4_adapted_seed42": {
+    "batch": 7520,
+    "best_epoch": 2,
+    "best_validation": {
+      "AUPRC_AP": 0.9778072528847275,
+      "AUROC": 0.97521104,
+      "Accuracy": 0.9259333333333334,
+      "BalancedAccuracy": 0.9259333333333333,
+      "F1": 0.9249881844574978,
+      "MCC": 0.8521372802653344,
+      "P": 0.9369443304609493,
+      "R": 0.9133333333333333
+    },
+    "complete": false,
+    "epoch": 7,
+    "optimizer_steps": 3752,
+    "status": "incomplete_session_budget"
+  },
+  "atcoder_cdlh_seed42": {
+    "batch": 13664,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.7377726719940572,
+      "AUROC": 0.7702488977777777,
+      "Accuracy": 0.7037333333333333,
+      "BalancedAccuracy": 0.7037333333333333,
+      "F1": 0.7355076776574218,
+      "MCC": 0.41976281133906224,
+      "P": 0.6642657493012255,
+      "R": 0.8238666666666666
+    },
+    "complete": false,
+    "epoch": 2,
+    "optimizer_steps": 974,
+    "status": "incomplete_session_budget"
+  },
+  "atcoder_codebert_seed42": {
+    "batch": 2416,
+    "best_epoch": 6,
+    "best_validation": {
+      "AUPRC_AP": 0.9213754898316132,
+      "AUROC": 0.9354971022222223,
+      "Accuracy": 0.8664,
+      "BalancedAccuracy": 0.8664000000000001,
+      "F1": 0.8723078883649803,
+      "MCC": 0.7359575616762668,
+      "P": 0.8353673419575299,
+      "R": 0.9126666666666666
+    },
+    "complete": false,
+    "epoch": 8,
+    "optimizer_steps": 3980,
+    "status": "incomplete_session_budget"
+  },
+  "bigclonebench_cdlh_seed42": {
+    "batch": 2176,
+    "best_epoch": 2,
+    "best_validation": {
+      "AUPRC_AP": 0.9327098322249984,
+      "AUROC": 0.9849971744613163,
+      "Accuracy": 0.9589002665170431,
+      "BalancedAccuracy": 0.9413885604054822,
+      "F1": 0.8526897938662644,
+      "MCC": 0.83177056480636,
+      "P": 0.7962441314553991,
+      "R": 0.9177489177489178
+    },
+    "complete": false,
+    "epoch": 3,
+    "optimizer_steps": 1162,
+    "status": "incomplete_session_budget"
+  },
+  "bigclonebench_codebert_seed42": {
+    "batch": 2720,
+    "best_epoch": 4,
+    "best_validation": {
+      "AUPRC_AP": 0.9239728460479647,
+      "AUROC": 0.9784368666520157,
+      "Accuracy": 0.9831673446486183,
+      "BalancedAccuracy": 0.9728296549005655,
+      "F1": 0.9365750528541226,
+      "MCC": 0.9272104079014903,
+      "P": 0.9152892561983471,
+      "R": 0.9588744588744589
+    },
+    "complete": false,
+    "epoch": 8,
+    "optimizer_steps": 3999,
+    "status": "incomplete_session_budget"
+  },
+  "codenet_codebert_seed42": {
+    "batch": 5952,
+    "best_epoch": 7,
+    "best_validation": {
+      "AUPRC_AP": 0.8449468575569437,
+      "AUROC": 0.8810693634115979,
+      "Accuracy": 0.8094790547798066,
+      "BalancedAccuracy": 0.8094790547798068,
+      "F1": 0.8202204484986697,
+      "MCC": 0.6234250859442544,
+      "P": 0.7764451906932118,
+      "R": 0.8692266380236305
+    },
+    "complete": false,
+    "epoch": 8,
+    "optimizer_steps": 4180,
+    "status": "incomplete_session_budget"
+  },
+  "focused_three_hop_c4_adapted_seed123": {
+    "batch": 750,
+    "best_epoch": 13,
+    "best_validation": {
+      "AUPRC_AP": 0.9368940887317191,
+      "AUROC": 0.9224833333333331,
+      "Accuracy": 0.8708333333333333,
+      "BalancedAccuracy": 0.8708333333333333,
+      "F1": 0.869198312236287,
+      "MCC": 0.7418985461991938,
+      "P": 0.8803418803418803,
+      "R": 0.8583333333333333
+    },
+    "complete": false,
+    "epoch": 16,
+    "optimizer_steps": 752,
+    "status": "incomplete_session_budget"
+  },
+  "focused_three_hop_mean_max_seed231": {
+    "batch": 84,
+    "best_epoch": 17,
+    "best_validation": {
+      "AUPRC_AP": 0.7466572846960022,
+      "AUROC": 0.7655888888888889,
+      "Accuracy": 0.7125,
+      "BalancedAccuracy": 0.7125,
+      "F1": 0.7206477732793523,
+      "MCC": 0.4257249409129198,
+      "P": 0.7007874015748031,
+      "R": 0.7416666666666667
+    },
+    "complete": false,
+    "epoch": 23,
+    "optimizer_steps": 1055,
+    "status": "incomplete_session_budget"
+  }
+}
