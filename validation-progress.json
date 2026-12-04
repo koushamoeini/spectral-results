@@ -54,22 +54,22 @@
     "status": "training"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
-    "batch": 2188,
-    "best_epoch": 5,
+    "batch": 0,
+    "best_epoch": 6,
     "best_validation": {
-      "AUPRC_AP": 0.7989349414872062,
-      "AUROC": 0.82636976,
-      "Accuracy": 0.7516,
-      "BalancedAccuracy": 0.7516,
-      "F1": 0.7707359094265321,
-      "MCC": 0.5103612951761277,
-      "P": 0.715607861060329,
-      "R": 0.8350666666666666
+      "AUPRC_AP": 0.807868751700189,
+      "AUROC": 0.8287797066666667,
+      "Accuracy": 0.7408,
+      "BalancedAccuracy": 0.7407999999999999,
+      "F1": 0.7727379003974749,
+      "MCC": 0.5018296328728171,
+      "P": 0.6879683597002498,
+      "R": 0.8813333333333333
     },
     "complete": false,
-    "epoch": 6,
+    "epoch": 7,
     "optimizer_steps": 3282,
-    "status": "validation_pending"
+    "status": "training"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
     "batch": 0,
