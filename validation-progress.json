@@ -18,22 +18,22 @@
     "status": "training"
   },
   "atcoder_without_spectral_seed231_f1_v1": {
-    "batch": 2188,
-    "best_epoch": 14,
+    "batch": 0,
+    "best_epoch": 18,
     "best_validation": {
-      "AUPRC_AP": 0.8367461773602878,
-      "AUROC": 0.8626050222222222,
-      "Accuracy": 0.7872,
-      "BalancedAccuracy": 0.7872,
-      "F1": 0.8019359642591214,
-      "MCC": 0.5808666069224447,
-      "P": 0.75,
-      "R": 0.8616
+      "AUPRC_AP": 0.850179873600184,
+      "AUROC": 0.8735992088888889,
+      "Accuracy": 0.7817333333333333,
+      "BalancedAccuracy": 0.7817333333333334,
+      "F1": 0.8064325410902211,
+      "MCC": 0.582762945940389,
+      "P": 0.7244529424261738,
+      "R": 0.9093333333333333
     },
     "complete": false,
-    "epoch": 18,
+    "epoch": 19,
     "optimizer_steps": 9846,
-    "status": "validation_pending"
+    "status": "training"
   },
   "atcoder_without_spectral_seed42_f1_v1": {
     "batch": 0,
