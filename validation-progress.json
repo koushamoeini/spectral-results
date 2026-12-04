@@ -67,8 +67,8 @@
       "R": 0.9016666666666666
     },
     "complete": false,
-    "epoch": 14,
-    "optimizer_steps": 611,
+    "epoch": 15,
+    "optimizer_steps": 658,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed231": {
@@ -85,8 +85,8 @@
       "R": 0.8933333333333333
     },
     "complete": false,
-    "epoch": 16,
-    "optimizer_steps": 705,
+    "epoch": 17,
+    "optimizer_steps": 752,
     "status": "training"
   },
   "focused_direct_full_seed231": {
@@ -139,8 +139,8 @@
       "R": 0.9116666666666666
     },
     "complete": false,
-    "epoch": 16,
-    "optimizer_steps": 705,
+    "epoch": 17,
+    "optimizer_steps": 752,
     "status": "training"
   }
 }
