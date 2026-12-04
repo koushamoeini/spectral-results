@@ -121,8 +121,8 @@
       "R": 0.8583333333333333
     },
     "complete": false,
-    "epoch": 21,
-    "optimizer_steps": 940,
+    "epoch": 22,
+    "optimizer_steps": 987,
     "status": "training"
   },
   "focused_three_hop_mean_max_seed231": {
