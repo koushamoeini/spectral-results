@@ -36,7 +36,7 @@
     "status": "training"
   },
   "atcoder_codebert_seed42": {
-    "batch": 0,
+    "batch": 8224,
     "best_epoch": 9,
     "best_validation": {
       "AUPRC_AP": 0.9195158031550145,
@@ -50,7 +50,7 @@
     },
     "complete": false,
     "epoch": 10,
-    "optimizer_steps": 4923,
+    "optimizer_steps": 5437,
     "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
@@ -157,8 +157,8 @@
       "R": 0.8666666666666667
     },
     "complete": false,
-    "epoch": 10,
-    "optimizer_steps": 423,
+    "epoch": 13,
+    "optimizer_steps": 564,
     "status": "training"
   },
   "focused_target_reference_mean_max_seed123": {
