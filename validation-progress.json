@@ -13,8 +13,15 @@
       "R": 0.9133333333333333
     },
     "complete": false,
-    "epoch": 4,
-    "optimizer_steps": 1641,
+    "epoch": 5,
+    "optimizer_steps": 2188,
+    "status": "training"
+  },
+  "atcoder_cdlh_seed42": {
+    "batch": 7680,
+    "complete": false,
+    "epoch": 1,
+    "optimizer_steps": 240,
     "status": "training"
   }
 }
