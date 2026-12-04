@@ -18,7 +18,7 @@
     "status": "training"
   },
   "atcoder_cdlh_seed42": {
-    "batch": 0,
+    "batch": 8096,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.7942455965770872,
@@ -32,7 +32,7 @@
     },
     "complete": false,
     "epoch": 3,
-    "optimizer_steps": 1094,
+    "optimizer_steps": 1347,
     "status": "training"
   },
   "atcoder_codebert_seed42": {
