@@ -72,7 +72,7 @@
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
-    "batch": 2188,
+    "batch": 116,
     "best_epoch": 19,
     "best_validation": {
       "AUPRC_AP": 0.8634717029576902,
@@ -85,9 +85,9 @@
       "R": 0.886
     },
     "complete": false,
-    "epoch": 22,
-    "optimizer_steps": 12034,
-    "status": "validation_pending"
+    "epoch": 23,
+    "optimizer_steps": 12063,
+    "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
     "batch": 6432,
@@ -126,7 +126,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
+    "batch": 0,
     "best_epoch": 14,
     "best_validation": {
       "AUPRC_AP": 0.8625412218662598,
@@ -139,8 +139,8 @@
       "R": 0.8686895810955961
     },
     "complete": false,
-    "epoch": 16,
+    "epoch": 17,
     "optimizer_steps": 8704,
-    "status": "validation_pending"
+    "status": "training"
   }
 }
