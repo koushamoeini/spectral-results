@@ -126,21 +126,21 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
-    "best_epoch": 20,
+    "batch": 0,
+    "best_epoch": 22,
     "best_validation": {
-      "AUPRC_AP": 0.8710578960439241,
-      "AUROC": 0.904350948891909,
-      "Accuracy": 0.8329081632653061,
-      "BalancedAccuracy": 0.8329081632653061,
-      "F1": 0.8405407136908194,
-      "MCC": 0.6688883305995191,
-      "P": 0.8038230608993996,
-      "R": 0.8807733619763695
+      "AUPRC_AP": 0.8651198289124371,
+      "AUROC": 0.9015888516990266,
+      "Accuracy": 0.8343179377013964,
+      "BalancedAccuracy": 0.8343179377013963,
+      "F1": 0.8410817772054089,
+      "MCC": 0.6710715928758144,
+      "P": 0.8080920564216778,
+      "R": 0.8768796992481203
     },
     "complete": false,
-    "epoch": 22,
+    "epoch": 23,
     "optimizer_steps": 11968,
-    "status": "validation_pending"
+    "status": "training"
   }
 }
