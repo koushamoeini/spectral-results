@@ -55,20 +55,20 @@
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
     "batch": 0,
-    "best_epoch": 1,
+    "best_epoch": 2,
     "best_validation": {
-      "AUPRC_AP": 0.630059909039671,
-      "AUROC": 0.6509147200000001,
-      "Accuracy": 0.5973333333333334,
-      "BalancedAccuracy": 0.5973333333333333,
-      "F1": 0.6889804325437693,
-      "MCC": 0.24095690146215315,
-      "P": 0.5612416107382551,
-      "R": 0.892
+      "AUPRC_AP": 0.7118897325866647,
+      "AUROC": 0.7354350488888889,
+      "Accuracy": 0.6598666666666667,
+      "BalancedAccuracy": 0.6598666666666667,
+      "F1": 0.7167758410125458,
+      "MCC": 0.3491689024618891,
+      "P": 0.6140384249572,
+      "R": 0.8608
     },
     "complete": false,
-    "epoch": 2,
-    "optimizer_steps": 547,
+    "epoch": 3,
+    "optimizer_steps": 1094,
     "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
