@@ -30,10 +30,10 @@
       "P": 0.7505766062602965,
       "R": 0.9112
     },
-    "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
-    "status": "training"
+    "complete": true,
+    "epoch": 36,
+    "optimizer_steps": 19145,
+    "status": "complete"
   },
   "atcoder_without_spectral_seed42_f1_v1": {
     "batch": 0,
