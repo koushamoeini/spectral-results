@@ -48,10 +48,10 @@
       "P": 0.7536365735395982,
       "R": 0.8704
     },
-    "complete": false,
-    "epoch": 38,
-    "optimizer_steps": 20239,
-    "status": "training"
+    "complete": true,
+    "epoch": 39,
+    "optimizer_steps": 20786,
+    "status": "complete"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
     "batch": 0,
@@ -67,8 +67,8 @@
       "R": 0.9248
     },
     "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
+    "epoch": 36,
+    "optimizer_steps": 19145,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
