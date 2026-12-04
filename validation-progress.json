@@ -120,10 +120,10 @@
       "P": 0.9311783107403545,
       "R": 0.9664502164502164
     },
-    "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 12034,
-    "status": "training"
+    "complete": true,
+    "epoch": 24,
+    "optimizer_steps": 12581,
+    "status": "complete"
   },
   "codenet_codebert_seed42": {
     "batch": 0,
