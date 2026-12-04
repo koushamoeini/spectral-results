@@ -13,12 +13,12 @@
       "R": 0.9997333333333334
     },
     "complete": false,
-    "epoch": 9,
-    "optimizer_steps": 4376,
+    "epoch": 10,
+    "optimizer_steps": 4923,
     "status": "training"
   },
   "atcoder_without_spectral_seed231_f1_v1": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 8,
     "best_validation": {
       "AUPRC_AP": 0.783436501934627,
@@ -32,8 +32,8 @@
     },
     "complete": false,
     "epoch": 9,
-    "optimizer_steps": 4376,
-    "status": "training"
+    "optimizer_steps": 4923,
+    "status": "validation_pending"
   },
   "atcoder_without_spectral_seed42_f1_v1": {
     "batch": 0,
