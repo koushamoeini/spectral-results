@@ -18,22 +18,22 @@
     "status": "training"
   },
   "atcoder_codebert_seed42": {
-    "batch": 8750,
-    "best_epoch": 21,
+    "batch": 0,
+    "best_epoch": 23,
     "best_validation": {
-      "AUPRC_AP": 0.9330111092314963,
-      "AUROC": 0.9365835822222222,
-      "Accuracy": 0.8841333333333333,
-      "BalancedAccuracy": 0.8841333333333333,
-      "F1": 0.8838701055726313,
-      "MCC": 0.7682745611551621,
-      "P": 0.8858826680953656,
-      "R": 0.8818666666666667
+      "AUPRC_AP": 0.9383738074301844,
+      "AUROC": 0.9405230755555556,
+      "Accuracy": 0.8867333333333334,
+      "BalancedAccuracy": 0.8867333333333334,
+      "F1": 0.8880247808607394,
+      "MCC": 0.7736725184505208,
+      "P": 0.8780138146748339,
+      "R": 0.8982666666666667
     },
     "complete": false,
-    "epoch": 23,
+    "epoch": 24,
     "optimizer_steps": 12581,
-    "status": "validation_pending"
+    "status": "training"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
     "batch": 0,
