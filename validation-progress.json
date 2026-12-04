@@ -1,10 +1,21 @@
 {
   "atcoder_codebert_seed42": {
-    "batch": 8750,
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.7879053440229631,
+      "AUROC": 0.8299376533333334,
+      "Accuracy": 0.7713333333333333,
+      "BalancedAccuracy": 0.7713333333333333,
+      "F1": 0.7926239419588875,
+      "MCC": 0.5544815043540989,
+      "P": 0.7251106194690266,
+      "R": 0.874
+    },
     "complete": false,
-    "epoch": 1,
+    "epoch": 2,
     "optimizer_steps": 547,
-    "status": "validation_pending"
+    "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
     "batch": 4832,
