@@ -36,7 +36,7 @@
     "status": "training"
   },
   "bigclonebench_codebert_seed42": {
-    "batch": 0,
+    "batch": 8224,
     "best_epoch": 4,
     "best_validation": {
       "AUPRC_AP": 0.9239728460479647,
@@ -50,7 +50,7 @@
     },
     "complete": false,
     "epoch": 5,
-    "optimizer_steps": 2188,
+    "optimizer_steps": 2702,
     "status": "training"
   },
   "codenet_codebert_seed42": {
