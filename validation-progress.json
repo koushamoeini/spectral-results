@@ -1,0 +1,20 @@
+{
+  "atcoder_c4_adapted_seed42": {
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.9747705873988927,
+      "AUROC": 0.9731508266666667,
+      "Accuracy": 0.9185333333333333,
+      "BalancedAccuracy": 0.9185333333333334,
+      "F1": 0.9168254832561938,
+      "MCC": 0.837773405088556,
+      "P": 0.9364571746384872,
+      "R": 0.898
+    },
+    "complete": false,
+    "epoch": 2,
+    "optimizer_steps": 547,
+    "status": "training"
+  }
+}
