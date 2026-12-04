@@ -18,10 +18,10 @@
     "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
-    "batch": 4832,
+    "batch": 9632,
     "complete": false,
     "epoch": 1,
-    "optimizer_steps": 151,
+    "optimizer_steps": 301,
     "status": "training"
   },
   "bigclonebench_codebert_seed42": {
