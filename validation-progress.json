@@ -90,7 +90,7 @@
     "status": "complete"
   },
   "focused_two_hop_c4_adapted_seed231": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 9,
     "best_validation": {
       "AUPRC_AP": 0.944014070481038,
@@ -104,8 +104,8 @@
     },
     "complete": false,
     "epoch": 16,
-    "optimizer_steps": 705,
-    "status": "training"
+    "optimizer_steps": 752,
+    "status": "validation_pending"
   },
   "focused_two_hop_full_seed123": {
     "batch": 0,
