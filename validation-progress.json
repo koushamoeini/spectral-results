@@ -1,6 +1,6 @@
 {
   "atcoder_without_spectral_seed123_f1_v1": {
-    "batch": 1284,
+    "batch": 1308,
     "best_epoch": 15,
     "best_validation": {
       "AUPRC_AP": 0.4982865277912486,
@@ -14,7 +14,7 @@
     },
     "complete": false,
     "epoch": 18,
-    "optimizer_steps": 9620,
+    "optimizer_steps": 9626,
     "status": "training"
   },
   "atcoder_without_spectral_seed231_f1_v1": {
