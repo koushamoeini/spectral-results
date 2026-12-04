@@ -1,6 +1,6 @@
 {
   "atcoder_cdlh_seed42": {
-    "batch": 7712,
+    "batch": 15392,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.7942455965770872,
@@ -14,7 +14,7 @@
     },
     "complete": false,
     "epoch": 7,
-    "optimizer_steps": 3523,
+    "optimizer_steps": 3763,
     "status": "training"
   },
   "atcoder_codebert_seed42": {
