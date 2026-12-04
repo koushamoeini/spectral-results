@@ -49,8 +49,8 @@
       "R": 0.9144
     },
     "complete": false,
-    "epoch": 22,
-    "optimizer_steps": 11487,
+    "epoch": 23,
+    "optimizer_steps": 12034,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
@@ -67,8 +67,8 @@
       "R": 0.8858666666666667
     },
     "complete": false,
-    "epoch": 18,
-    "optimizer_steps": 9299,
+    "epoch": 19,
+    "optimizer_steps": 9846,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
@@ -126,7 +126,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 8693,
+    "batch": 0,
     "best_epoch": 14,
     "best_validation": {
       "AUPRC_AP": 0.8625412218662598,
@@ -139,8 +139,8 @@
       "R": 0.8686895810955961
     },
     "complete": false,
-    "epoch": 18,
+    "epoch": 19,
     "optimizer_steps": 9792,
-    "status": "validation_pending"
+    "status": "training"
   }
 }
