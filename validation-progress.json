@@ -157,8 +157,8 @@
       "R": 0.92
     },
     "complete": false,
-    "epoch": 20,
-    "optimizer_steps": 893,
+    "epoch": 21,
+    "optimizer_steps": 940,
     "status": "training"
   },
   "focused_target_reference_full_seed123": {
@@ -265,8 +265,8 @@
       "R": 0.885
     },
     "complete": false,
-    "epoch": 13,
-    "optimizer_steps": 564,
+    "epoch": 14,
+    "optimizer_steps": 611,
     "status": "training"
   },
   "focused_three_hop_mean_max_seed231": {
