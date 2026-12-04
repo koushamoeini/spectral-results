@@ -1,6 +1,6 @@
 {
   "atcoder_cdlh_seed42": {
-    "batch": 15264,
+    "batch": 17500,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.7942455965770872,
@@ -14,8 +14,8 @@
     },
     "complete": false,
     "epoch": 8,
-    "optimizer_steps": 4306,
-    "status": "training"
+    "optimizer_steps": 4376,
+    "status": "validation_pending"
   },
   "atcoder_codebert_seed42": {
     "batch": 0,
@@ -90,7 +90,7 @@
     "status": "complete"
   },
   "bigclonebench_cdlh_seed42": {
-    "batch": 5632,
+    "batch": 11520,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.9633596309849262,
@@ -104,7 +104,7 @@
     },
     "complete": false,
     "epoch": 7,
-    "optimizer_steps": 3458,
+    "optimizer_steps": 3642,
     "status": "training"
   },
   "bigclonebench_codebert_seed42": {
