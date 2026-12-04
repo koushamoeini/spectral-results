@@ -1,6 +1,6 @@
 {
   "atcoder_codebert_seed42": {
-    "batch": 0,
+    "batch": 2416,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.9213754898316132,
@@ -14,11 +14,11 @@
     },
     "complete": false,
     "epoch": 8,
-    "optimizer_steps": 3829,
-    "status": "training"
+    "optimizer_steps": 3980,
+    "status": "incomplete_session_budget"
   },
   "bigclonebench_cdlh_seed42": {
-    "batch": 0,
+    "batch": 2176,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.9327098322249984,
@@ -32,11 +32,11 @@
     },
     "complete": false,
     "epoch": 3,
-    "optimizer_steps": 1094,
-    "status": "training"
+    "optimizer_steps": 1162,
+    "status": "incomplete_session_budget"
   },
   "bigclonebench_codebert_seed42": {
-    "batch": 2288,
+    "batch": 2720,
     "best_epoch": 4,
     "best_validation": {
       "AUPRC_AP": 0.9239728460479647,
@@ -50,11 +50,11 @@
     },
     "complete": false,
     "epoch": 8,
-    "optimizer_steps": 3972,
-    "status": "training"
+    "optimizer_steps": 3999,
+    "status": "incomplete_session_budget"
   },
   "codenet_codebert_seed42": {
-    "batch": 0,
+    "batch": 5952,
     "best_epoch": 7,
     "best_validation": {
       "AUPRC_AP": 0.8449468575569437,
@@ -68,11 +68,11 @@
     },
     "complete": false,
     "epoch": 8,
-    "optimizer_steps": 3808,
-    "status": "training"
+    "optimizer_steps": 4180,
+    "status": "incomplete_session_budget"
   },
   "focused_three_hop_c4_adapted_seed123": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 13,
     "best_validation": {
       "AUPRC_AP": 0.9368940887317191,
@@ -86,8 +86,8 @@
     },
     "complete": false,
     "epoch": 16,
-    "optimizer_steps": 705,
-    "status": "training"
+    "optimizer_steps": 752,
+    "status": "incomplete_session_budget"
   },
   "focused_three_hop_full_seed123": {
     "batch": 0,
@@ -144,7 +144,7 @@
     "status": "complete"
   },
   "focused_three_hop_mean_max_seed231": {
-    "batch": 188,
+    "batch": 84,
     "best_epoch": 17,
     "best_validation": {
       "AUPRC_AP": 0.7466572846960022,
@@ -157,9 +157,9 @@
       "R": 0.7416666666666667
     },
     "complete": false,
-    "epoch": 22,
-    "optimizer_steps": 1034,
-    "status": "validation_pending"
+    "epoch": 23,
+    "optimizer_steps": 1055,
+    "status": "incomplete_session_budget"
   },
   "focused_two_hop_c4_adapted_seed123": {
     "batch": 0,
