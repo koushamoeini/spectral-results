@@ -121,8 +121,8 @@
       "R": 0.9664502164502164
     },
     "complete": false,
-    "epoch": 19,
-    "optimizer_steps": 9846,
+    "epoch": 20,
+    "optimizer_steps": 10393,
     "status": "training"
   },
   "codenet_codebert_seed42": {
