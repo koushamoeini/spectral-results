@@ -36,22 +36,22 @@
     "status": "training"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
-    "batch": 2188,
-    "best_epoch": 12,
+    "batch": 0,
+    "best_epoch": 15,
     "best_validation": {
-      "AUPRC_AP": 0.8223898613200296,
-      "AUROC": 0.8502257066666666,
-      "Accuracy": 0.7649333333333334,
-      "BalancedAccuracy": 0.7649333333333332,
-      "F1": 0.791311553030303,
-      "MCC": 0.5476553005691527,
-      "P": 0.7114729672200937,
-      "R": 0.8913333333333333
+      "AUPRC_AP": 0.8346127017207282,
+      "AUROC": 0.8605886311111111,
+      "Accuracy": 0.7727333333333334,
+      "BalancedAccuracy": 0.7727333333333333,
+      "F1": 0.8003280032800328,
+      "MCC": 0.56757798158883,
+      "P": 0.713673874438525,
+      "R": 0.9109333333333334
     },
     "complete": false,
-    "epoch": 15,
+    "epoch": 16,
     "optimizer_steps": 8205,
-    "status": "validation_pending"
+    "status": "training"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
     "batch": 0,
@@ -85,8 +85,8 @@
       "R": 0.886
     },
     "complete": false,
-    "epoch": 27,
-    "optimizer_steps": 14222,
+    "epoch": 28,
+    "optimizer_steps": 14769,
     "status": "training"
   },
   "bigclonebench_cdlh_seed42": {
