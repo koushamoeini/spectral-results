@@ -49,12 +49,12 @@
       "R": 0.8704
     },
     "complete": false,
-    "epoch": 33,
-    "optimizer_steps": 17504,
+    "epoch": 34,
+    "optimizer_steps": 18051,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
-    "batch": 0,
+    "batch": 1032,
     "best_epoch": 26,
     "best_validation": {
       "AUPRC_AP": 0.8698126059179928,
@@ -68,7 +68,7 @@
     },
     "complete": false,
     "epoch": 30,
-    "optimizer_steps": 15863,
+    "optimizer_steps": 16121,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
@@ -126,7 +126,7 @@
     "status": "training"
   },
   "codenet_codebert_seed42": {
-    "batch": 1408,
+    "batch": 8693,
     "best_epoch": 14,
     "best_validation": {
       "AUPRC_AP": 0.8625412218662598,
@@ -140,7 +140,7 @@
     },
     "complete": false,
     "epoch": 20,
-    "optimizer_steps": 10424,
-    "status": "training"
+    "optimizer_steps": 10880,
+    "status": "validation_pending"
   }
 }
