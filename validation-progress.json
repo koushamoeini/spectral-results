@@ -54,7 +54,7 @@
     "status": "training"
   },
   "focused_direct_c4_adapted_seed123": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.952627792240332,
@@ -68,43 +68,43 @@
     },
     "complete": false,
     "epoch": 3,
-    "optimizer_steps": 94,
-    "status": "training"
+    "optimizer_steps": 141,
+    "status": "validation_pending"
   },
   "focused_direct_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 2,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.9546634174962911,
-      "AUROC": 0.9494999999999999,
-      "Accuracy": 0.8766666666666667,
-      "BalancedAccuracy": 0.8766666666666667,
-      "F1": 0.8776859504132232,
-      "MCC": 0.7534379847658494,
-      "P": 0.8704918032786885,
-      "R": 0.885
+      "AUPRC_AP": 0.9630061568036032,
+      "AUROC": 0.9596666666666666,
+      "Accuracy": 0.9,
+      "BalancedAccuracy": 0.9,
+      "F1": 0.898989898989899,
+      "MCC": 0.8001600480160056,
+      "P": 0.9081632653061225,
+      "R": 0.89
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 94,
+    "epoch": 4,
+    "optimizer_steps": 141,
     "status": "training"
   },
   "focused_source_only_c4_adapted_seed231": {
     "batch": 0,
-    "best_epoch": 2,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.9505470765627912,
-      "AUROC": 0.9467861111111112,
-      "Accuracy": 0.8883333333333333,
-      "BalancedAccuracy": 0.8883333333333333,
-      "F1": 0.8877721943048577,
-      "MCC": 0.7767055029127428,
-      "P": 0.8922558922558923,
-      "R": 0.8833333333333333
+      "AUPRC_AP": 0.9632163650917142,
+      "AUROC": 0.9616222222222222,
+      "Accuracy": 0.9041666666666667,
+      "BalancedAccuracy": 0.9041666666666667,
+      "F1": 0.9064279902359642,
+      "MCC": 0.8092791690801131,
+      "P": 0.8855325914149443,
+      "R": 0.9283333333333333
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 94,
+    "epoch": 4,
+    "optimizer_steps": 141,
     "status": "training"
   }
 }
