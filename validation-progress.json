@@ -123,7 +123,7 @@
     "complete": false,
     "epoch": 16,
     "optimizer_steps": 752,
-    "status": "incomplete_session_budget"
+    "status": "validation_pending"
   },
   "focused_three_hop_mean_max_seed231": {
     "batch": 84,
