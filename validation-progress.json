@@ -49,8 +49,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 5,
-    "optimizer_steps": 2188,
+    "epoch": 6,
+    "optimizer_steps": 2735,
     "status": "training"
   },
   "focused_direct_c4_adapted_seed123": {
@@ -72,7 +72,7 @@
     "status": "training"
   },
   "focused_direct_c4_adapted_seed231": {
-    "batch": 0,
+    "batch": 750,
     "best_epoch": 9,
     "best_validation": {
       "AUPRC_AP": 0.9731891339482448,
@@ -86,8 +86,8 @@
     },
     "complete": false,
     "epoch": 11,
-    "optimizer_steps": 470,
-    "status": "training"
+    "optimizer_steps": 517,
+    "status": "validation_pending"
   },
   "focused_direct_full_seed231": {
     "batch": 0,
@@ -139,8 +139,8 @@
       "R": 0.9316666666666666
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 470,
+    "epoch": 12,
+    "optimizer_steps": 517,
     "status": "training"
   }
 }
