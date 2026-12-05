@@ -67,8 +67,8 @@
       "R": 0.9229333333333334
     },
     "complete": false,
-    "epoch": 49,
-    "optimizer_steps": 26256,
+    "epoch": 50,
+    "optimizer_steps": 26803,
     "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
