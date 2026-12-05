@@ -18,7 +18,7 @@
     "status": "training"
   },
   "atcoder_codebert_seed42": {
-    "batch": 0,
+    "batch": 8750,
     "best_epoch": 23,
     "best_validation": {
       "AUPRC_AP": 0.9383738074301844,
@@ -32,8 +32,8 @@
     },
     "complete": false,
     "epoch": 25,
-    "optimizer_steps": 13128,
-    "status": "training"
+    "optimizer_steps": 13675,
+    "status": "validation_pending"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
     "batch": 0,
