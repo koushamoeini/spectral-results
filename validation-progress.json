@@ -90,7 +90,7 @@
     "status": "complete"
   },
   "bigclonebench_cdlh_seed42": {
-    "batch": 17344,
+    "batch": 17500,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.9633596309849262,
@@ -104,8 +104,8 @@
     },
     "complete": false,
     "epoch": 7,
-    "optimizer_steps": 3824,
-    "status": "training"
+    "optimizer_steps": 3829,
+    "status": "validation_pending"
   },
   "bigclonebench_codebert_seed42": {
     "batch": 0,
