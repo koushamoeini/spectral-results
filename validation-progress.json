@@ -126,7 +126,7 @@
     "status": "complete"
   },
   "codenet_codebert_seed42": {
-    "batch": 0,
+    "batch": 8693,
     "best_epoch": 22,
     "best_validation": {
       "AUPRC_AP": 0.8651198289124371,
@@ -140,7 +140,7 @@
     },
     "complete": false,
     "epoch": 24,
-    "optimizer_steps": 12512,
-    "status": "training"
+    "optimizer_steps": 13056,
+    "status": "validation_pending"
   }
 }
