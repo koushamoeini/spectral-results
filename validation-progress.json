@@ -1,6 +1,6 @@
 {
   "atcoder_cdlh_seed42": {
-    "batch": 0,
+    "batch": 4640,
     "best_epoch": 2,
     "best_validation": {
       "AUPRC_AP": 0.7942455965770872,
@@ -14,11 +14,11 @@
     },
     "complete": false,
     "epoch": 10,
-    "optimizer_steps": 4923,
-    "status": "training"
+    "optimizer_steps": 5068,
+    "status": "incomplete_session_budget"
   },
   "atcoder_codebert_seed42": {
-    "batch": 0,
+    "batch": 3824,
     "best_epoch": 23,
     "best_validation": {
       "AUPRC_AP": 0.9383738074301844,
@@ -32,8 +32,8 @@
     },
     "complete": false,
     "epoch": 26,
-    "optimizer_steps": 13675,
-    "status": "training"
+    "optimizer_steps": 13914,
+    "status": "incomplete_session_budget"
   },
   "atcoder_without_hard_negative_seed123_f1_v1": {
     "batch": 0,
@@ -54,7 +54,7 @@
     "status": "complete"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
-    "batch": 0,
+    "batch": 796,
     "best_epoch": 58,
     "best_validation": {
       "AUPRC_AP": 0.8699387531695261,
@@ -68,8 +68,8 @@
     },
     "complete": false,
     "epoch": 63,
-    "optimizer_steps": 33914,
-    "status": "training"
+    "optimizer_steps": 34113,
+    "status": "incomplete_session_budget"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
     "batch": 0,
@@ -90,7 +90,7 @@
     "status": "complete"
   },
   "bigclonebench_cdlh_seed42": {
-    "batch": 5952,
+    "batch": 11712,
     "best_epoch": 6,
     "best_validation": {
       "AUPRC_AP": 0.9633596309849262,
@@ -104,8 +104,8 @@
     },
     "complete": false,
     "epoch": 8,
-    "optimizer_steps": 4015,
-    "status": "training"
+    "optimizer_steps": 4195,
+    "status": "incomplete_session_budget"
   },
   "bigclonebench_codebert_seed42": {
     "batch": 0,
@@ -126,7 +126,7 @@
     "status": "complete"
   },
   "codenet_codebert_seed42": {
-    "batch": 0,
+    "batch": 4640,
     "best_epoch": 24,
     "best_validation": {
       "AUPRC_AP": 0.8784815798959608,
@@ -140,7 +140,7 @@
     },
     "complete": false,
     "epoch": 26,
-    "optimizer_steps": 13600,
-    "status": "training"
+    "optimizer_steps": 13890,
+    "status": "incomplete_session_budget"
   }
 }
