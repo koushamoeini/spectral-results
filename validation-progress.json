@@ -120,13 +120,13 @@
       "P": 0.7536365735395982,
       "R": 0.8704
     },
-    "complete": false,
-    "epoch": 38,
-    "optimizer_steps": 20239,
-    "status": "training"
+    "complete": true,
+    "epoch": 39,
+    "optimizer_steps": 20786,
+    "status": "complete"
   },
   "atcoder_without_hard_negative_seed231_f1_v1": {
-    "batch": 2188,
+    "batch": 504,
     "best_epoch": 58,
     "best_validation": {
       "AUPRC_AP": 0.8699387531695261,
@@ -139,9 +139,9 @@
       "R": 0.9092
     },
     "complete": false,
-    "epoch": 60,
-    "optimizer_steps": 32820,
-    "status": "validation_pending"
+    "epoch": 65,
+    "optimizer_steps": 35134,
+    "status": "training"
   },
   "atcoder_without_hard_negative_seed42_f1_v1": {
     "batch": 0,
