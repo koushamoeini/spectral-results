@@ -13,26 +13,26 @@
       "R": 0.8929333333333334
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 5470,
+    "epoch": 12,
+    "optimizer_steps": 6017,
     "status": "training"
   },
   "bce_42": {
     "batch": 0,
-    "best_epoch": 10,
+    "best_epoch": 11,
     "best_validation": {
-      "AUPRC_AP": 0.8366055461986197,
-      "AUROC": 0.8523279555555555,
-      "Accuracy": 0.7668,
-      "BalancedAccuracy": 0.7667999999999999,
-      "F1": 0.7894039735099337,
-      "MCC": 0.5463365406473661,
-      "P": 0.7196487376509331,
-      "R": 0.8741333333333333
+      "AUPRC_AP": 0.8429154433375579,
+      "AUROC": 0.8600562844444444,
+      "Accuracy": 0.7757333333333334,
+      "BalancedAccuracy": 0.7757333333333334,
+      "F1": 0.7942759295499021,
+      "MCC": 0.5606513833208108,
+      "P": 0.7336195210122006,
+      "R": 0.8658666666666667
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 5470,
+    "epoch": 12,
+    "optimizer_steps": 6017,
     "status": "training"
   },
   "det_full_42_a": {
@@ -49,8 +49,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 10,
-    "optimizer_steps": 4923,
+    "epoch": 11,
+    "optimizer_steps": 5470,
     "status": "training"
   },
   "det_full_42_b": {
@@ -67,8 +67,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 10,
-    "optimizer_steps": 4923,
+    "epoch": 11,
+    "optimizer_steps": 5470,
     "status": "training"
   },
   "full_123": {
@@ -85,8 +85,8 @@
       "R": 0.9970666666666667
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 5470,
+    "epoch": 12,
+    "optimizer_steps": 6017,
     "status": "training"
   },
   "full_231": {
@@ -103,8 +103,8 @@
       "R": 0.9989333333333333
     },
     "complete": false,
-    "epoch": 12,
-    "optimizer_steps": 6017,
+    "epoch": 13,
+    "optimizer_steps": 6564,
     "status": "training"
   },
   "full_42": {
@@ -121,12 +121,12 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 5470,
+    "epoch": 12,
+    "optimizer_steps": 6017,
     "status": "training"
   },
   "no_hard_negative_42": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 10,
     "best_validation": {
       "AUPRC_AP": 0.8417797180920206,
@@ -140,7 +140,7 @@
     },
     "complete": false,
     "epoch": 11,
-    "optimizer_steps": 5470,
-    "status": "training"
+    "optimizer_steps": 6017,
+    "status": "validation_pending"
   }
 }
