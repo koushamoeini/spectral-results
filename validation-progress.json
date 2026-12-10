@@ -13,12 +13,12 @@
       "R": 0.8897333333333334
     },
     "complete": false,
-    "epoch": 59,
-    "optimizer_steps": 31726,
+    "epoch": 60,
+    "optimizer_steps": 32273,
     "status": "training"
   },
   "bce_42": {
-    "batch": 0,
+    "batch": 368,
     "best_epoch": 44,
     "best_validation": {
       "AUPRC_AP": 0.8606394681304761,
@@ -31,8 +31,8 @@
       "R": 0.8873333333333333
     },
     "complete": false,
-    "epoch": 59,
-    "optimizer_steps": 31726,
+    "epoch": 60,
+    "optimizer_steps": 32365,
     "status": "training"
   },
   "det_full_42_a": {
@@ -49,8 +49,8 @@
       "R": 0.9997333333333334
     },
     "complete": false,
-    "epoch": 56,
-    "optimizer_steps": 30085,
+    "epoch": 57,
+    "optimizer_steps": 30632,
     "status": "training"
   },
   "det_full_42_b": {
@@ -67,12 +67,12 @@
       "R": 0.9997333333333334
     },
     "complete": false,
-    "epoch": 53,
-    "optimizer_steps": 28444,
+    "epoch": 54,
+    "optimizer_steps": 28991,
     "status": "training"
   },
   "full_123": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 47,
     "best_validation": {
       "AUPRC_AP": 0.8221648780993873,
@@ -85,12 +85,12 @@
       "R": 0.8824
     },
     "complete": false,
-    "epoch": 57,
+    "epoch": 58,
     "optimizer_steps": 31179,
-    "status": "validation_pending"
+    "status": "training"
   },
   "full_231": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 48,
     "best_validation": {
       "AUPRC_AP": 0.4985800593028119,
@@ -104,8 +104,8 @@
     },
     "complete": false,
     "epoch": 59,
-    "optimizer_steps": 31726,
-    "status": "training"
+    "optimizer_steps": 32273,
+    "status": "validation_pending"
   },
   "full_42": {
     "batch": 0,
@@ -120,10 +120,10 @@
       "P": 0.5005007009813739,
       "R": 0.9996
     },
-    "complete": false,
-    "epoch": 60,
-    "optimizer_steps": 32273,
-    "status": "training"
+    "complete": true,
+    "epoch": 61,
+    "optimizer_steps": 32820,
+    "status": "complete"
   },
   "no_hard_negative_42": {
     "batch": 0,
@@ -138,9 +138,9 @@
       "P": 0.7636572742955722,
       "R": 0.8853333333333333
     },
-    "complete": false,
-    "epoch": 60,
-    "optimizer_steps": 32273,
-    "status": "training"
+    "complete": true,
+    "epoch": 61,
+    "optimizer_steps": 32820,
+    "status": "complete"
   }
 }
