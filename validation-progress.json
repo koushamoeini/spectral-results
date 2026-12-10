@@ -31,8 +31,8 @@
       "R": 0.8964
     },
     "complete": false,
-    "epoch": 16,
-    "optimizer_steps": 8205,
+    "epoch": 17,
+    "optimizer_steps": 8752,
     "status": "training"
   },
   "bce_42": {
@@ -144,7 +144,7 @@
     "status": "complete"
   },
   "no_hard_negative_123": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 14,
     "best_validation": {
       "AUPRC_AP": 0.8291757617633959,
@@ -157,9 +157,9 @@
       "R": 0.8852
     },
     "complete": false,
-    "epoch": 16,
+    "epoch": 17,
     "optimizer_steps": 8752,
-    "status": "validation_pending"
+    "status": "training"
   },
   "no_hard_negative_231": {
     "batch": 0,
@@ -175,8 +175,8 @@
       "R": 0.8766666666666667
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 7658,
+    "epoch": 16,
+    "optimizer_steps": 8205,
     "status": "training"
   },
   "no_hard_negative_42": {
@@ -198,7 +198,7 @@
     "status": "complete"
   },
   "only_auc_ranking_42": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 12,
     "best_validation": {
       "AUPRC_AP": 0.8488782112815938,
@@ -210,13 +210,13 @@
       "P": 0.7470364829094257,
       "R": 0.8654666666666667
     },
-    "complete": false,
-    "epoch": 15,
+    "complete": true,
+    "epoch": 16,
     "optimizer_steps": 8205,
-    "status": "validation_pending"
+    "status": "complete"
   },
   "only_hard_negative_42": {
-    "batch": 0,
+    "batch": 1172,
     "best_epoch": 9,
     "best_validation": {
       "AUPRC_AP": 0.5018825586582489,
@@ -229,8 +229,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 13,
-    "optimizer_steps": 6564,
+    "epoch": 14,
+    "optimizer_steps": 7404,
     "status": "training"
   },
   "only_reconstruction_42": {
@@ -247,27 +247,27 @@
       "R": 0.8845333333333333
     },
     "complete": false,
-    "epoch": 12,
-    "optimizer_steps": 6017,
+    "epoch": 13,
+    "optimizer_steps": 6564,
     "status": "training"
   },
   "only_spectral_42": {
     "batch": 0,
-    "best_epoch": 13,
+    "best_epoch": 15,
     "best_validation": {
-      "AUPRC_AP": 0.7835813392080309,
-      "AUROC": 0.809700408888889,
-      "Accuracy": 0.7347333333333333,
-      "BalancedAccuracy": 0.7347333333333333,
-      "F1": 0.7681910865132537,
-      "MCC": 0.4903406337227298,
-      "P": 0.6821520951888257,
-      "R": 0.8790666666666667
+      "AUPRC_AP": 0.7946110186664992,
+      "AUROC": 0.8207726755555556,
+      "Accuracy": 0.7308,
+      "BalancedAccuracy": 0.7308,
+      "F1": 0.7693625771076079,
+      "MCC": 0.48979700689141215,
+      "P": 0.6729616306954437,
+      "R": 0.898
     },
-    "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 7658,
-    "status": "training"
+    "complete": true,
+    "epoch": 16,
+    "optimizer_steps": 8205,
+    "status": "complete"
   },
   "only_topology_reconstruction_42": {
     "batch": 0,
@@ -283,8 +283,8 @@
       "R": 0.8926666666666667
     },
     "complete": false,
-    "epoch": 8,
-    "optimizer_steps": 3829,
+    "epoch": 9,
+    "optimizer_steps": 4376,
     "status": "training"
   }
 }
