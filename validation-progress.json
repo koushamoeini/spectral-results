@@ -13,12 +13,12 @@
       "R": 0.8844
     },
     "complete": false,
-    "epoch": 25,
-    "optimizer_steps": 13128,
+    "epoch": 26,
+    "optimizer_steps": 13675,
     "status": "training"
   },
   "bce_42": {
-    "batch": 0,
+    "batch": 284,
     "best_epoch": 24,
     "best_validation": {
       "AUPRC_AP": 0.8639524082980258,
@@ -31,8 +31,8 @@
       "R": 0.862
     },
     "complete": false,
-    "epoch": 26,
-    "optimizer_steps": 13675,
+    "epoch": 27,
+    "optimizer_steps": 14293,
     "status": "training"
   },
   "det_full_42_a": {
@@ -49,12 +49,12 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 24,
-    "optimizer_steps": 12581,
+    "epoch": 25,
+    "optimizer_steps": 13128,
     "status": "training"
   },
   "det_full_42_b": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 1,
     "best_validation": {
       "AUPRC_AP": 0.5060578887745021,
@@ -67,9 +67,9 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 22,
+    "epoch": 23,
     "optimizer_steps": 12034,
-    "status": "validation_pending"
+    "status": "training"
   },
   "full_123": {
     "batch": 0,
@@ -85,8 +85,8 @@
       "R": 0.9961333333333333
     },
     "complete": false,
-    "epoch": 25,
-    "optimizer_steps": 13128,
+    "epoch": 26,
+    "optimizer_steps": 13675,
     "status": "training"
   },
   "full_231": {
@@ -103,12 +103,12 @@
       "R": 0.9990666666666667
     },
     "complete": false,
-    "epoch": 26,
-    "optimizer_steps": 13675,
+    "epoch": 27,
+    "optimizer_steps": 14222,
     "status": "training"
   },
   "full_42": {
-    "batch": 1004,
+    "batch": 544,
     "best_epoch": 1,
     "best_validation": {
       "AUPRC_AP": 0.5060578887745021,
@@ -121,8 +121,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 26,
-    "optimizer_steps": 13926,
+    "epoch": 27,
+    "optimizer_steps": 14358,
     "status": "training"
   },
   "no_hard_negative_42": {
@@ -139,8 +139,8 @@
       "R": 0.9045333333333333
     },
     "complete": false,
-    "epoch": 25,
-    "optimizer_steps": 13128,
+    "epoch": 26,
+    "optimizer_steps": 13675,
     "status": "training"
   }
 }
