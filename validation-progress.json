@@ -1,20 +1,20 @@
 {
   "bce_123": {
-    "batch": 1420,
-    "best_epoch": 13,
+    "batch": 0,
+    "best_epoch": 15,
     "best_validation": {
-      "AUPRC_AP": 0.834016663768073,
-      "AUROC": 0.8597462755555556,
-      "Accuracy": 0.7803333333333333,
-      "BalancedAccuracy": 0.7803333333333333,
-      "F1": 0.8,
-      "MCC": 0.5718343580030436,
-      "P": 0.7342618384401114,
-      "R": 0.8786666666666667
+      "AUPRC_AP": 0.8399081262942374,
+      "AUROC": 0.8672165244444445,
+      "Accuracy": 0.7840666666666667,
+      "BalancedAccuracy": 0.7840666666666667,
+      "F1": 0.8094593799635272,
+      "MCC": 0.5894565092504113,
+      "P": 0.7242867670281082,
+      "R": 0.9173333333333333
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 8013,
+    "epoch": 16,
+    "optimizer_steps": 8205,
     "status": "training"
   },
   "bce_42": {
@@ -31,8 +31,8 @@
       "R": 0.8613333333333333
     },
     "complete": false,
-    "epoch": 16,
-    "optimizer_steps": 8205,
+    "epoch": 17,
+    "optimizer_steps": 8752,
     "status": "training"
   },
   "det_full_42_a": {
@@ -49,8 +49,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 7658,
+    "epoch": 16,
+    "optimizer_steps": 8205,
     "status": "training"
   },
   "det_full_42_b": {
@@ -67,12 +67,12 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 14,
-    "optimizer_steps": 7111,
+    "epoch": 15,
+    "optimizer_steps": 7658,
     "status": "training"
   },
   "full_123": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 15,
     "best_validation": {
       "AUPRC_AP": 0.5178584444358574,
@@ -86,11 +86,11 @@
     },
     "complete": false,
     "epoch": 16,
-    "optimizer_steps": 8205,
-    "status": "training"
+    "optimizer_steps": 8752,
+    "status": "validation_pending"
   },
   "full_231": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 10,
     "best_validation": {
       "AUPRC_AP": 0.5020997415605669,
@@ -103,9 +103,9 @@
       "R": 0.9989333333333333
     },
     "complete": false,
-    "epoch": 16,
+    "epoch": 17,
     "optimizer_steps": 8752,
-    "status": "validation_pending"
+    "status": "training"
   },
   "full_42": {
     "batch": 0,
@@ -121,8 +121,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 16,
-    "optimizer_steps": 8205,
+    "epoch": 17,
+    "optimizer_steps": 8752,
     "status": "training"
   },
   "no_hard_negative_42": {
@@ -139,8 +139,8 @@
       "R": 0.8748
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 7658,
+    "epoch": 16,
+    "optimizer_steps": 8205,
     "status": "training"
   }
 }
