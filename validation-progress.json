@@ -1,6 +1,6 @@
 {
   "bce_123": {
-    "batch": 1448,
+    "batch": 0,
     "best_epoch": 29,
     "best_validation": {
       "AUPRC_AP": 0.868763705871,
@@ -13,12 +13,12 @@
       "R": 0.8897333333333334
     },
     "complete": false,
-    "epoch": 37,
-    "optimizer_steps": 20054,
+    "epoch": 38,
+    "optimizer_steps": 20239,
     "status": "training"
   },
   "bce_42": {
-    "batch": 0,
+    "batch": 316,
     "best_epoch": 31,
     "best_validation": {
       "AUPRC_AP": 0.8631408388532094,
@@ -31,12 +31,12 @@
       "R": 0.8861333333333333
     },
     "complete": false,
-    "epoch": 38,
-    "optimizer_steps": 20239,
+    "epoch": 39,
+    "optimizer_steps": 20865,
     "status": "training"
   },
   "det_full_42_a": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 32,
     "best_validation": {
       "AUPRC_AP": 0.5135736202373582,
@@ -50,11 +50,11 @@
     },
     "complete": false,
     "epoch": 36,
-    "optimizer_steps": 19145,
-    "status": "training"
+    "optimizer_steps": 19692,
+    "status": "validation_pending"
   },
   "det_full_42_b": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 32,
     "best_validation": {
       "AUPRC_AP": 0.5135736202373582,
@@ -68,11 +68,11 @@
     },
     "complete": false,
     "epoch": 34,
-    "optimizer_steps": 18051,
-    "status": "training"
+    "optimizer_steps": 18598,
+    "status": "validation_pending"
   },
   "full_123": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 35,
     "best_validation": {
       "AUPRC_AP": 0.7411594983286078,
@@ -85,9 +85,9 @@
       "R": 0.9226666666666666
     },
     "complete": false,
-    "epoch": 36,
+    "epoch": 37,
     "optimizer_steps": 19692,
-    "status": "validation_pending"
+    "status": "training"
   },
   "full_231": {
     "batch": 0,
@@ -103,8 +103,8 @@
       "R": 0.9990666666666667
     },
     "complete": false,
-    "epoch": 38,
-    "optimizer_steps": 20239,
+    "epoch": 39,
+    "optimizer_steps": 20786,
     "status": "training"
   },
   "full_42": {
@@ -121,12 +121,12 @@
       "R": 0.9992
     },
     "complete": false,
-    "epoch": 38,
-    "optimizer_steps": 20239,
+    "epoch": 39,
+    "optimizer_steps": 20786,
     "status": "training"
   },
   "no_hard_negative_42": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 33,
     "best_validation": {
       "AUPRC_AP": 0.8658922295004677,
@@ -140,7 +140,7 @@
     },
     "complete": false,
     "epoch": 38,
-    "optimizer_steps": 20239,
-    "status": "training"
+    "optimizer_steps": 20786,
+    "status": "validation_pending"
   }
 }
