@@ -13,8 +13,8 @@
       "R": 0.8897333333333334
     },
     "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
+    "epoch": 36,
+    "optimizer_steps": 19145,
     "status": "training"
   },
   "bce_42": {
@@ -31,8 +31,8 @@
       "R": 0.8861333333333333
     },
     "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
+    "epoch": 36,
+    "optimizer_steps": 19145,
     "status": "training"
   },
   "det_full_42_a": {
@@ -49,8 +49,8 @@
       "R": 0.9992
     },
     "complete": false,
-    "epoch": 33,
-    "optimizer_steps": 17504,
+    "epoch": 34,
+    "optimizer_steps": 18051,
     "status": "training"
   },
   "det_full_42_b": {
@@ -67,8 +67,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 31,
-    "optimizer_steps": 16410,
+    "epoch": 32,
+    "optimizer_steps": 16957,
     "status": "training"
   },
   "full_123": {
@@ -85,8 +85,8 @@
       "R": 0.9126666666666666
     },
     "complete": false,
-    "epoch": 34,
-    "optimizer_steps": 18051,
+    "epoch": 35,
+    "optimizer_steps": 18598,
     "status": "training"
   },
   "full_231": {
@@ -103,8 +103,8 @@
       "R": 0.9990666666666667
     },
     "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
+    "epoch": 36,
+    "optimizer_steps": 19145,
     "status": "training"
   },
   "full_42": {
@@ -121,8 +121,8 @@
       "R": 0.9992
     },
     "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
+    "epoch": 36,
+    "optimizer_steps": 19145,
     "status": "training"
   },
   "no_hard_negative_42": {
@@ -139,8 +139,8 @@
       "R": 0.8853333333333333
     },
     "complete": false,
-    "epoch": 35,
-    "optimizer_steps": 18598,
+    "epoch": 36,
+    "optimizer_steps": 19145,
     "status": "training"
   }
 }
