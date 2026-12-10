@@ -31,8 +31,8 @@
       "R": 0.882
     },
     "complete": false,
-    "epoch": 29,
-    "optimizer_steps": 15863,
+    "epoch": 30,
+    "optimizer_steps": 16410,
     "status": "validation_pending"
   },
   "bce_42": {
@@ -73,20 +73,20 @@
   },
   "comparators__rtvnn_seed231": {
     "batch": 0,
-    "best_epoch": 5,
+    "best_epoch": 6,
     "best_validation": {
-      "AUPRC_AP": 0.9017249180776159,
-      "AUROC": 0.9099018222222222,
-      "Accuracy": 0.8292666666666667,
-      "BalancedAccuracy": 0.8292666666666666,
-      "F1": 0.8376750966596945,
-      "MCC": 0.6620960439078718,
-      "P": 0.798356892593935,
-      "R": 0.8810666666666667
+      "AUPRC_AP": 0.9055490622028155,
+      "AUROC": 0.9136210133333333,
+      "Accuracy": 0.832,
+      "BalancedAccuracy": 0.8320000000000001,
+      "F1": 0.8417681778224287,
+      "MCC": 0.669119621531786,
+      "P": 0.7955138855922146,
+      "R": 0.8937333333333334
     },
     "complete": false,
-    "epoch": 6,
-    "optimizer_steps": 2735,
+    "epoch": 7,
+    "optimizer_steps": 3282,
     "status": "training"
   },
   "comparators__rtvnn_seed42": {
@@ -211,8 +211,8 @@
       "R": 0.8853333333333333
     },
     "complete": false,
-    "epoch": 30,
-    "optimizer_steps": 15863,
+    "epoch": 31,
+    "optimizer_steps": 16410,
     "status": "training"
   },
   "no_hard_negative_231": {
@@ -229,8 +229,8 @@
       "R": 0.8802666666666666
     },
     "complete": false,
-    "epoch": 29,
-    "optimizer_steps": 15316,
+    "epoch": 30,
+    "optimizer_steps": 15863,
     "status": "training"
   },
   "no_hard_negative_42": {
@@ -283,8 +283,8 @@
       "R": 0.8792
     },
     "complete": false,
-    "epoch": 14,
-    "optimizer_steps": 7111,
+    "epoch": 15,
+    "optimizer_steps": 7658,
     "status": "training"
   },
   "only_hard_negative_42": {
@@ -355,8 +355,8 @@
       "R": 0.8952
     },
     "complete": false,
-    "epoch": 14,
-    "optimizer_steps": 7111,
+    "epoch": 15,
+    "optimizer_steps": 7658,
     "status": "training"
   },
   "only_topology_reconstruction_42": {
