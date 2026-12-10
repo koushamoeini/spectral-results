@@ -18,21 +18,21 @@
     "status": "complete"
   },
   "bce_231": {
-    "batch": 0,
-    "best_epoch": 18,
+    "batch": 160,
+    "best_epoch": 19,
     "best_validation": {
-      "AUPRC_AP": 0.8629483913870544,
-      "AUROC": 0.8784413333333333,
-      "Accuracy": 0.7930666666666667,
-      "BalancedAccuracy": 0.7930666666666667,
-      "F1": 0.8109622411693057,
-      "MCC": 0.5969300839593438,
-      "P": 0.7464125560538116,
-      "R": 0.8877333333333334
+      "AUPRC_AP": 0.8749064614865556,
+      "AUROC": 0.8897188444444445,
+      "Accuracy": 0.8116,
+      "BalancedAccuracy": 0.8116,
+      "F1": 0.8239910313901345,
+      "MCC": 0.6294707499214918,
+      "P": 0.7731416549789621,
+      "R": 0.882
     },
     "complete": false,
-    "epoch": 19,
-    "optimizer_steps": 9846,
+    "epoch": 20,
+    "optimizer_steps": 10433,
     "status": "training"
   },
   "bce_42": {
@@ -144,25 +144,25 @@
     "status": "complete"
   },
   "no_hard_negative_123": {
-    "batch": 1096,
-    "best_epoch": 14,
+    "batch": 0,
+    "best_epoch": 19,
     "best_validation": {
-      "AUPRC_AP": 0.8291757617633959,
-      "AUROC": 0.8475128177777778,
-      "Accuracy": 0.7633333333333333,
-      "BalancedAccuracy": 0.7633333333333333,
-      "F1": 0.7890420727359163,
-      "MCC": 0.5430436201503902,
-      "P": 0.7117281303602059,
-      "R": 0.8852
+      "AUPRC_AP": 0.8275665586260867,
+      "AUROC": 0.8524897422222222,
+      "Accuracy": 0.7721333333333333,
+      "BalancedAccuracy": 0.7721333333333333,
+      "F1": 0.7942698928614421,
+      "MCC": 0.5573247878440586,
+      "P": 0.7239411893789774,
+      "R": 0.8797333333333334
     },
     "complete": false,
-    "epoch": 19,
-    "optimizer_steps": 10120,
+    "epoch": 20,
+    "optimizer_steps": 10393,
     "status": "training"
   },
   "no_hard_negative_231": {
-    "batch": 228,
+    "batch": 0,
     "best_epoch": 14,
     "best_validation": {
       "AUPRC_AP": 0.8378818248840314,
@@ -175,8 +175,8 @@
       "R": 0.8766666666666667
     },
     "complete": false,
-    "epoch": 18,
-    "optimizer_steps": 9356,
+    "epoch": 19,
+    "optimizer_steps": 9846,
     "status": "training"
   },
   "no_hard_negative_42": {
@@ -217,20 +217,20 @@
   },
   "only_graph_42": {
     "batch": 0,
-    "best_epoch": 2,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.7689629482814322,
-      "AUROC": 0.8010748,
-      "Accuracy": 0.7212666666666666,
-      "BalancedAccuracy": 0.7212666666666667,
-      "F1": 0.75392855040904,
-      "MCC": 0.45900231880039977,
-      "P": 0.6748498577599832,
-      "R": 0.854
+      "AUPRC_AP": 0.7941866687429877,
+      "AUROC": 0.825938151111111,
+      "Accuracy": 0.7474666666666666,
+      "BalancedAccuracy": 0.7474666666666667,
+      "F1": 0.7803039090592738,
+      "MCC": 0.518649082603477,
+      "P": 0.690515294600698,
+      "R": 0.8969333333333334
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 1094,
+    "epoch": 4,
+    "optimizer_steps": 1641,
     "status": "training"
   },
   "only_hard_negative_42": {
@@ -264,10 +264,10 @@
       "P": 0.7302458296751536,
       "R": 0.8872
     },
-    "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 7658,
-    "status": "training"
+    "complete": true,
+    "epoch": 16,
+    "optimizer_steps": 8205,
+    "status": "complete"
   },
   "only_spectral_42": {
     "batch": 0,
@@ -289,24 +289,24 @@
   },
   "only_spectral_variance_42": {
     "batch": 0,
-    "best_epoch": 2,
+    "best_epoch": 3,
     "best_validation": {
-      "AUPRC_AP": 0.748882351190259,
-      "AUROC": 0.765166728888889,
-      "Accuracy": 0.6811333333333334,
-      "BalancedAccuracy": 0.6811333333333334,
-      "F1": 0.7340265806595118,
-      "MCC": 0.3948405973164606,
-      "P": 0.6295907660020986,
-      "R": 0.88
+      "AUPRC_AP": 0.8062414926014301,
+      "AUROC": 0.8249711377777779,
+      "Accuracy": 0.7374666666666667,
+      "BalancedAccuracy": 0.7374666666666667,
+      "F1": 0.7705930327391355,
+      "MCC": 0.496071199726322,
+      "P": 0.6842540864887233,
+      "R": 0.8818666666666667
     },
     "complete": false,
-    "epoch": 3,
-    "optimizer_steps": 1094,
+    "epoch": 4,
+    "optimizer_steps": 1641,
     "status": "training"
   },
   "only_topology_reconstruction_42": {
-    "batch": 0,
+    "batch": 208,
     "best_epoch": 10,
     "best_validation": {
       "AUPRC_AP": 0.8402832236943932,
@@ -319,8 +319,8 @@
       "R": 0.8638666666666667
     },
     "complete": false,
-    "epoch": 11,
-    "optimizer_steps": 5470,
+    "epoch": 12,
+    "optimizer_steps": 6069,
     "status": "training"
   }
 }
