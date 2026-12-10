@@ -12,13 +12,31 @@
       "P": 0.7772859638905067,
       "R": 0.8897333333333334
     },
+    "complete": true,
+    "epoch": 61,
+    "optimizer_steps": 32820,
+    "status": "complete"
+  },
+  "bce_231": {
+    "batch": 0,
+    "best_epoch": 1,
+    "best_validation": {
+      "AUPRC_AP": 0.720087594970596,
+      "AUROC": 0.7550624533333333,
+      "Accuracy": 0.6704,
+      "BalancedAccuracy": 0.6704,
+      "F1": 0.7270318021201413,
+      "MCC": 0.3745664883383059,
+      "P": 0.6204297022238975,
+      "R": 0.8778666666666667
+    },
     "complete": false,
-    "epoch": 60,
-    "optimizer_steps": 32273,
+    "epoch": 2,
+    "optimizer_steps": 547,
     "status": "training"
   },
   "bce_42": {
-    "batch": 368,
+    "batch": 0,
     "best_epoch": 44,
     "best_validation": {
       "AUPRC_AP": 0.8606394681304761,
@@ -30,10 +48,10 @@
       "P": 0.7640642939150402,
       "R": 0.8873333333333333
     },
-    "complete": false,
-    "epoch": 60,
-    "optimizer_steps": 32365,
-    "status": "training"
+    "complete": true,
+    "epoch": 61,
+    "optimizer_steps": 32820,
+    "status": "complete"
   },
   "det_full_42_a": {
     "batch": 0,
@@ -49,12 +67,12 @@
       "R": 0.9997333333333334
     },
     "complete": false,
-    "epoch": 57,
-    "optimizer_steps": 30632,
+    "epoch": 58,
+    "optimizer_steps": 31179,
     "status": "training"
   },
   "det_full_42_b": {
-    "batch": 0,
+    "batch": 2188,
     "best_epoch": 50,
     "best_validation": {
       "AUPRC_AP": 0.5132341189267521,
@@ -68,8 +86,8 @@
     },
     "complete": false,
     "epoch": 54,
-    "optimizer_steps": 28991,
-    "status": "training"
+    "optimizer_steps": 29538,
+    "status": "validation_pending"
   },
   "full_123": {
     "batch": 0,
@@ -85,8 +103,8 @@
       "R": 0.8824
     },
     "complete": false,
-    "epoch": 58,
-    "optimizer_steps": 31179,
+    "epoch": 59,
+    "optimizer_steps": 31726,
     "status": "training"
   },
   "full_231": {
@@ -103,8 +121,8 @@
       "R": 0.9925333333333334
     },
     "complete": false,
-    "epoch": 59,
-    "optimizer_steps": 32273,
+    "epoch": 60,
+    "optimizer_steps": 32820,
     "status": "validation_pending"
   },
   "full_42": {
