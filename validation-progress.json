@@ -19,21 +19,21 @@
   },
   "split-b__mean_max_bce_seed231": {
     "batch": 0,
-    "best_epoch": 23,
+    "best_epoch": 29,
     "best_validation": {
-      "AUPRC_AP": 0.8835259753060261,
-      "AUROC": 0.890862808888889,
-      "Accuracy": 0.8096,
-      "BalancedAccuracy": 0.8096,
-      "F1": 0.8197652404392276,
-      "MCC": 0.6231772962270019,
-      "P": 0.7782171099928109,
-      "R": 0.866
+      "AUPRC_AP": 0.8836508299149166,
+      "AUROC": 0.8926603644444444,
+      "Accuracy": 0.8104666666666667,
+      "BalancedAccuracy": 0.8104666666666667,
+      "F1": 0.8208230919518498,
+      "MCC": 0.6251242619246433,
+      "P": 0.7782956854308594,
+      "R": 0.8682666666666666
     },
     "complete": false,
-    "epoch": 29,
-    "optimizer_steps": 15316,
-    "status": "training"
+    "epoch": 31,
+    "optimizer_steps": 16410,
+    "status": "incomplete_session_budget"
   },
   "split-b__mean_max_bce_seed42": {
     "batch": 0,
@@ -85,9 +85,9 @@
       "R": 0.8728
     },
     "complete": false,
-    "epoch": 29,
-    "optimizer_steps": 15316,
-    "status": "training"
+    "epoch": 31,
+    "optimizer_steps": 16410,
+    "status": "incomplete_session_budget"
   },
   "split-b__mean_max_full_seed42": {
     "batch": 0,
@@ -139,9 +139,9 @@
       "R": 0.8798666666666667
     },
     "complete": false,
-    "epoch": 26,
-    "optimizer_steps": 13675,
-    "status": "training"
+    "epoch": 31,
+    "optimizer_steps": 16410,
+    "status": "incomplete_session_budget"
   },
   "split-b__spectral_bce_seed42": {
     "batch": 0,
@@ -180,22 +180,22 @@
     "status": "incomplete_session_budget"
   },
   "split-b__spectral_full_seed231": {
-    "batch": 16,
-    "best_epoch": 26,
+    "batch": 0,
+    "best_epoch": 30,
     "best_validation": {
-      "AUPRC_AP": 0.8644175567014561,
-      "AUROC": 0.8720544622222222,
-      "Accuracy": 0.7828666666666667,
-      "BalancedAccuracy": 0.7828666666666666,
-      "F1": 0.7997048152020171,
-      "MCC": 0.5739032693348651,
-      "P": 0.7421527222919758,
-      "R": 0.8669333333333333
+      "AUPRC_AP": 0.8521984544049941,
+      "AUROC": 0.8714041066666667,
+      "Accuracy": 0.7846666666666666,
+      "BalancedAccuracy": 0.7846666666666666,
+      "F1": 0.807348204699988,
+      "MCC": 0.5858047418365862,
+      "P": 0.7304122598748112,
+      "R": 0.9024
     },
     "complete": false,
-    "epoch": 27,
-    "optimizer_steps": 14226,
-    "status": "training"
+    "epoch": 31,
+    "optimizer_steps": 16410,
+    "status": "incomplete_session_budget"
   },
   "split-b__spectral_full_seed42": {
     "batch": 0,
