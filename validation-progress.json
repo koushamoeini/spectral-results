@@ -13,8 +13,8 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 20,
-    "optimizer_steps": 10393,
+    "epoch": 25,
+    "optimizer_steps": 13128,
     "status": "training"
   },
   "split-b__mean_max_bce_seed123": {
