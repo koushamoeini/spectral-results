@@ -1,6 +1,6 @@
 {
   "split-a": {
-    "batch": 2188,
+    "batch": 0,
     "best_epoch": 1,
     "best_validation": {
       "AUPRC_AP": 0.5060578887745021,
@@ -13,9 +13,9 @@
       "R": 1.0
     },
     "complete": false,
-    "epoch": 15,
-    "optimizer_steps": 8205,
-    "status": "validation_pending"
+    "epoch": 20,
+    "optimizer_steps": 10393,
+    "status": "training"
   },
   "split-b__mean_max_bce_seed123": {
     "batch": 0,
