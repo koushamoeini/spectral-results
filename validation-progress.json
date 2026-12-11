@@ -36,94 +36,94 @@
     "status": "training"
   },
   "split-b__mean_max_full_seed123": {
-    "batch": 0,
-    "best_epoch": 22,
+    "batch": 1184,
+    "best_epoch": 27,
     "best_validation": {
-      "AUPRC_AP": 0.8850831574573913,
-      "AUROC": 0.8894720977777778,
-      "Accuracy": 0.8030666666666667,
-      "BalancedAccuracy": 0.8030666666666666,
-      "F1": 0.8153057396523696,
-      "MCC": 0.6115278968469104,
-      "P": 0.7676006592889099,
-      "R": 0.8693333333333333
+      "AUPRC_AP": 0.876494325875714,
+      "AUROC": 0.8874583733333333,
+      "Accuracy": 0.8026,
+      "BalancedAccuracy": 0.8026,
+      "F1": 0.8180197898100916,
+      "MCC": 0.6140821333277604,
+      "P": 0.7587504275453198,
+      "R": 0.8873333333333333
     },
     "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 12034,
+    "epoch": 28,
+    "optimizer_steps": 15065,
     "status": "training"
   },
   "split-b__mean_max_full_seed42": {
     "batch": 0,
-    "best_epoch": 22,
+    "best_epoch": 26,
     "best_validation": {
-      "AUPRC_AP": 0.8735429317543373,
-      "AUROC": 0.8797044,
-      "Accuracy": 0.7874666666666666,
-      "BalancedAccuracy": 0.7874666666666666,
-      "F1": 0.8059174479483745,
-      "MCC": 0.5856159774510274,
-      "P": 0.7415415639704235,
-      "R": 0.8825333333333333
+      "AUPRC_AP": 0.8715498993437045,
+      "AUROC": 0.87770808,
+      "Accuracy": 0.7972,
+      "BalancedAccuracy": 0.7972,
+      "F1": 0.806709874189859,
+      "MCC": 0.5972987242030638,
+      "P": 0.7705753823743627,
+      "R": 0.8464
     },
     "complete": false,
-    "epoch": 24,
-    "optimizer_steps": 12581,
+    "epoch": 29,
+    "optimizer_steps": 15316,
     "status": "training"
   },
   "split-b__spectral_bce_seed123": {
     "batch": 0,
-    "best_epoch": 21,
+    "best_epoch": 23,
     "best_validation": {
-      "AUPRC_AP": 0.8905331864791959,
-      "AUROC": 0.8942538311111112,
-      "Accuracy": 0.8110666666666667,
-      "BalancedAccuracy": 0.8110666666666667,
-      "F1": 0.8215140445899988,
-      "MCC": 0.6264407029651731,
-      "P": 0.7784674146574362,
-      "R": 0.8696
+      "AUPRC_AP": 0.8885925992932456,
+      "AUROC": 0.8933661066666668,
+      "Accuracy": 0.8116,
+      "BalancedAccuracy": 0.8116,
+      "F1": 0.8238154613466334,
+      "MCC": 0.6292793981681029,
+      "P": 0.7736533957845433,
+      "R": 0.8809333333333333
     },
     "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 12034,
+    "epoch": 28,
+    "optimizer_steps": 14769,
     "status": "training"
   },
   "split-b__spectral_bce_seed42": {
     "batch": 0,
-    "best_epoch": 22,
+    "best_epoch": 26,
     "best_validation": {
-      "AUPRC_AP": 0.8825364537777944,
-      "AUROC": 0.8892267466666667,
-      "Accuracy": 0.7981333333333334,
-      "BalancedAccuracy": 0.7981333333333334,
-      "F1": 0.8155008530343651,
-      "MCC": 0.6071232771619315,
-      "P": 0.7508976660682226,
-      "R": 0.8922666666666667
+      "AUPRC_AP": 0.8869008650233389,
+      "AUROC": 0.8945986222222222,
+      "Accuracy": 0.811,
+      "BalancedAccuracy": 0.811,
+      "F1": 0.8229563479672766,
+      "MCC": 0.6277524009457858,
+      "P": 0.7739927170210267,
+      "R": 0.8785333333333334
     },
     "complete": false,
-    "epoch": 23,
-    "optimizer_steps": 12034,
+    "epoch": 27,
+    "optimizer_steps": 14222,
     "status": "training"
   },
   "split-b__spectral_full_seed123": {
-    "batch": 0,
-    "best_epoch": 20,
+    "batch": 2188,
+    "best_epoch": 25,
     "best_validation": {
-      "AUPRC_AP": 0.8747887860569548,
-      "AUROC": 0.8820597688888889,
-      "Accuracy": 0.7946,
-      "BalancedAccuracy": 0.7946,
-      "F1": 0.8086454257499535,
-      "MCC": 0.5956531909187233,
-      "P": 0.7568887338681549,
-      "R": 0.868
+      "AUPRC_AP": 0.8660795794170445,
+      "AUROC": 0.8784290133333333,
+      "Accuracy": 0.7905333333333333,
+      "BalancedAccuracy": 0.7905333333333333,
+      "F1": 0.8096680397383087,
+      "MCC": 0.5931808674935888,
+      "P": 0.7418960923623446,
+      "R": 0.8910666666666667
     },
     "complete": false,
-    "epoch": 24,
-    "optimizer_steps": 12581,
-    "status": "training"
+    "epoch": 28,
+    "optimizer_steps": 15316,
+    "status": "validation_pending"
   },
   "split-b__spectral_full_seed42": {
     "batch": 0,
@@ -139,8 +139,8 @@
       "R": 0.8845333333333333
     },
     "complete": false,
-    "epoch": 22,
-    "optimizer_steps": 11487,
+    "epoch": 27,
+    "optimizer_steps": 14222,
     "status": "training"
   }
 }
