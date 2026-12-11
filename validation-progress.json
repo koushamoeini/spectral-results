@@ -13,9 +13,9 @@
       "R": 0.9988
     },
     "complete": false,
-    "epoch": 30,
-    "optimizer_steps": 15863,
-    "status": "training"
+    "epoch": 31,
+    "optimizer_steps": 16410,
+    "status": "incomplete_session_budget"
   },
   "split-b__mean_max_bce_seed123": {
     "batch": 0,
