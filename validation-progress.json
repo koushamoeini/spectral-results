@@ -1,20 +1,20 @@
 {
   "split-a": {
     "batch": 0,
-    "best_epoch": 1,
+    "best_epoch": 29,
     "best_validation": {
-      "AUPRC_AP": 0.5060578887745021,
-      "AUROC": 0.49891977777777774,
-      "Accuracy": 0.5002666666666666,
-      "BalancedAccuracy": 0.5002666666666666,
-      "F1": 0.6667852062588905,
-      "MCC": 0.016332109378331964,
-      "P": 0.5001333688983729,
-      "R": 1.0
+      "AUPRC_AP": 0.5111171335948035,
+      "AUROC": 0.5107247733333333,
+      "Accuracy": 0.5016666666666667,
+      "BalancedAccuracy": 0.5016666666666667,
+      "F1": 0.667141648483769,
+      "MCC": 0.031173354193855092,
+      "P": 0.5008357290900581,
+      "R": 0.9988
     },
     "complete": false,
-    "epoch": 25,
-    "optimizer_steps": 13128,
+    "epoch": 30,
+    "optimizer_steps": 15863,
     "status": "training"
   },
   "split-b__mean_max_bce_seed123": {
